@@ -1,0 +1,72 @@
+{
+  "title": "Phase 4 pre-registration: does the unit-of-analysis artefact replicate in CTX-M and SHV?",
+  "written": "2026-11-07",
+  "status": "Written and committed BEFORE any CTX-M or SHV quantity was computed. No number below was derived from either family; the TEM values are quoted as the benchmark being replicated against.",
+  "rationale": "Phase 2e showed that scoring a per-position predictor at the substitution level inflates area under the curve in TEM beta-lactamase, moving model entropy from 0.647 to 0.492 and active-site proximity from 0.724 to 0.558. If that is a property of how variant-effect studies are analysed rather than a quirk of TEM, it must appear again in families that share nothing with TEM except the class A fold and the practice of cataloguing resistance variants by position.",
+
+  "design": {
+    "families": ["CTX-M", "SHV"],
+    "comparison": "resistance positions versus all other positions in the mature protein",
+    "why_this_comparison": "Neither family has a Stiffler-equivalent deep mutational scan, so neutral and loss-of-function labels from measured fitness are unavailable. The artefact under test concerns the unit of analysis and does not require an assay. Running the replication without one is deliberate: it shows the finding does not depend on having a DMS, which is why it generalises.",
+    "substitution_level": "positives are catalogued resistance substitutions; negatives are all other possible single substitutions at non-resistance positions",
+    "position_level": "positives are residues carrying at least one catalogued resistance substitution; negatives are all other residues",
+    "predictors": "the Phase 2 set, minus any that require the assay: model log-ratio and entropy for ESMC-300M, ESMC-600M and ESM-2 650M; Pfam conservation and Pfam column entropy; BLOSUM62, charge, hydropathy and volume change; sequence index; active-site proximity from that family's own crystal structure",
+    "blocking_precondition": "No area under the curve is computed for a family until that family's Gate A passes on its own structure and its own catalogued variants. The TEM mapping is assumed NOT to transfer."
+  },
+
+  "predictions": [
+    {
+      "id": "P1",
+      "statement": "The substitution-level inflation appears in both families: the mean shift (substitution-level minus position-level area under the curve) across per-position predictors is greater than zero in CTX-M and in SHV.",
+      "benchmark": "TEM: mean +0.115 across 7 per-position predictors, range -0.006 to +0.174",
+      "falsified_if": "The mean shift across per-position predictors is less than or equal to zero in either family, or its bootstrap interval includes zero in both families.",
+      "confidence": "high",
+      "note": "This is the core replication. Failure here means the TEM result was family-specific and the methodological claim collapses to a single-protein observation."
+    },
+    {
+      "id": "P2",
+      "statement": "Within each family, the shift correlates positively across predictors with that predictor's own substitution-level area under the curve.",
+      "benchmark": "TEM: Pearson r = +0.881, p = 3e-06, over 17 predictors",
+      "falsified_if": "The within-family Pearson correlation is negative, or is positive but with p > 0.05, in either family.",
+      "confidence": "high",
+      "mechanism_being_tested": "The artefact is predicted to push predictors away from chance in whichever direction they already lean, rather than to add a constant offset. A correlation near zero with a non-zero mean shift would instead support the constant-offset model, which Phase 2e rejected for TEM.",
+      "note": "P1 and P2 are not independent: a mean shift above zero with no correlation would still falsify the mechanism while supporting the phenomenon. Both verdicts are reported separately."
+    },
+    {
+      "id": "P3",
+      "statement": "The shift is larger in the family where more substitutions share a position. Operationalised as: the ratio R = (mean labelled substitutions per positive position) / (mean labelled substitutions per negative position) is associated with the mean absolute shift across the three families.",
+      "benchmark": "TEM: 1.36 resistance rows per resistance position against 9.32 neutral rows per neutral position, R = 0.146",
+      "falsified_if": "The family with the more extreme imbalance shows the smaller mean absolute shift.",
+      "confidence": "low",
+      "stated_limitation": "With three families this is a comparison of three points. No correlation coefficient computed over three families is inferential, and none will be reported as though it were. P3 is registered as a directional check and will be reported descriptively whatever the outcome.",
+      "secondary": "Within each family, the coefficient of variation of labelled substitutions per positive position is also recorded, since variation among positive positions is the quantity that actually drives the reweighting."
+    },
+    {
+      "id": "P4",
+      "statement": "At the position level, no predictor separates resistance residues from the rest in either family: every 95 per cent interval contains 0.5.",
+      "benchmark": "TEM: all 17 intervals contain 0.5 except semantic change, which is significantly below it",
+      "falsified_if": "Any predictor's position-level interval lies entirely above 0.5 in either family.",
+      "confidence": "medium",
+      "note": "This is the prediction most likely to fail, and failure would be the most interesting outcome. CTX-M has substantially more catalogued extended-spectrum variants than TEM, so the position-level test will be better powered; a real effect that TEM was too small to detect could surface. A predictor clearing chance in CTX-M would not undo P1 to P3, which concern the artefact rather than the biology. Active-site proximity is the most likely candidate, given the evidence-tier result in TEM.",
+      "additional_report": "The minimum detectable effect at the position level is reported per family, so that a null is stated with its own floor rather than asserted."
+    }
+  ],
+
+  "controls_carried_over": [
+    "Gate A per family, derived from that family's own crystal structure, blocking",
+    "position-clustered bootstrap for every per-position predictor",
+    "residualisation rather than caliper matching wherever a nuisance covariate is removed, because caliper matching leaked +0.122 in TEM and is not used again",
+    "a sequence-index-equivalent control in each family, as the per-position predictor expected NOT to be aligned with labelling density (TEM shift: -0.006)"
+  ],
+
+  "what_would_make_us_abandon_the_claim": "If either family's Gate A is ambiguous, work stops and is reported as ambiguous rather than resolved by a best guess. A cross-family claim built on an unverified residue mapping would be worse than no claim, because the numbering error in this protein class is silent: in TEM, the wrong convention still produced a complete, plausible-looking table in which 95 per cent of rows were mislabelled.",
+
+  "deliverables": [
+    "results/amr/gate_a_ctxm.json",
+    "results/amr/gate_a_shv.json",
+    "results/amr/phase4_ctxm.json",
+    "results/amr/phase4_shv.json",
+    "results/amr/phase4_synthesis.json",
+    "results/amr/fig_cross_family.png"
+  ]
+}
