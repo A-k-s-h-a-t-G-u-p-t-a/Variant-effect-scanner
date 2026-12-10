@@ -1,0 +1,218 @@
+assay_id,assay_category,uniprot_id,family,target_length,status,reason,eligible_residues,positive_substitutions,negative_substitutions,residues_with_positive_substitutions,residues_with_negative_substitutions,positive_residues,negative_residues
+A0A140D2T1_ZIKV_Sourisseau_2019,,A0A140D2T1_ZIKV,,3423,excluded,Target length or alphabet outside the protocol,,,,,,,
+A0A192B1T2_9HIV1_Haddox_2018,,A0A192B1T2_9HIV1,,852,excluded,Target length or alphabet outside the protocol,,,,,,,
+A0A1I9GEU1_NEIME_Kennouche_2019,,A0A1I9GEU1_NEIME,,161,excluded,Outside the eukaryotic cohort,,,,,,,
+A0A247D711_LISMN_Stadelmann_2021,,A0A247D711_LISMN,,87,excluded,Outside the eukaryotic cohort,,,,,,,
+A0A2Z5U3Z0_9INFA_Doud_2016,,A0A2Z5U3Z0_9INFA,,565,excluded,Target length or alphabet outside the protocol,,,,,,,
+A0A2Z5U3Z0_9INFA_Wu_2014,,A0A2Z5U3Z0_9INFA,,565,excluded,Target length or alphabet outside the protocol,,,,,,,
+A4D664_9INFA_Soh_2019,,A4D664_9INFA,,759,excluded,Target length or alphabet outside the protocol,,,,,,,
+A4GRB6_PSEAI_Chen_2020,,A4GRB6_PSEAI,,266,excluded,Outside the eukaryotic cohort,,,,,,,
+A4_HUMAN_Seuma_2022,,A4_HUMAN,,770,excluded,Target length or alphabet outside the protocol,,,,,,,
+AACC1_PSEAI_Dandage_2018,,AACC1_PSEAI,,177,excluded,Outside the eukaryotic cohort,,,,,,,
+ACE2_HUMAN_Chan_2020,,ACE2_HUMAN,,805,excluded,Target length or alphabet outside the protocol,,,,,,,
+ADRB2_HUMAN_Jones_2020,,ADRB2_HUMAN,,413,excluded,Readout outside the protocol,,,,,,,
+AICDA_HUMAN_Gajula_2014_3cycles,,AICDA_HUMAN,,198,excluded,Readout outside the protocol,,,,,,,
+AMFR_HUMAN_Tsuboyama_2023_4G3O,Folding stability,AMFR_HUMAN,AMFR_HUMAN_Tsuboyama_2023_4G3O,47,eligible,,47.0,186.0,634.0,33.0,46.0,11.0,36.0
+AMIE_PSEAE_Wrenbeck_2017,,AMIE_PSEAE,,346,excluded,Outside the eukaryotic cohort,,,,,,,
+ANCSZ_Hobbs_2022,,ANCSZ,,627,excluded,Target length or alphabet outside the protocol,,,,,,,
+ARGR_ECOLI_Tsuboyama_2023_1AOY,,ARGR_ECOLI,,69,excluded,Outside the eukaryotic cohort,,,,,,,
+B2L11_HUMAN_Dutta_2010_binding-Mcl-1,,B2L11_HUMAN,,198,excluded,Readout outside the protocol,,,,,,,
+BBC1_YEAST_Tsuboyama_2023_1TG0,Folding stability,BBC1_YEAST,BBC1_YEAST_Tsuboyama_2023_1TG0,64,eligible,,64.0,377.0,707.0,54.0,57.0,21.0,43.0
+BCHB_CHLTE_Tsuboyama_2023_2KRU,,BCHB_CHLTE,,52,excluded,Outside the eukaryotic cohort,,,,,,,
+BLAT_ECOLX_Deng_2012,,BLAT_ECOLX,,286,excluded,Outside the eukaryotic cohort,,,,,,,
+BLAT_ECOLX_Firnberg_2014,,BLAT_ECOLX,,286,excluded,Outside the eukaryotic cohort,,,,,,,
+BLAT_ECOLX_Jacquier_2013,,BLAT_ECOLX,,286,excluded,Outside the eukaryotic cohort,,,,,,,
+BLAT_ECOLX_Stiffler_2015,,BLAT_ECOLX,,286,excluded,Outside the eukaryotic cohort,,,,,,,
+BRCA1_HUMAN_Findlay_2018,,BRCA1_HUMAN,,1863,excluded,Target length or alphabet outside the protocol,,,,,,,
+BRCA2_HUMAN_Erwood_2022_HEK293T,,BRCA2_HUMAN,,3418,excluded,Target length or alphabet outside the protocol,,,,,,,
+C6KNH7_9INFA_Lee_2018,,C6KNH7_9INFA,,566,excluded,Target length or alphabet outside the protocol,,,,,,,
+CALM1_HUMAN_Weile_2017,,CALM1_HUMAN,,149,excluded,Readout outside the protocol,,,,,,,
+CAPSD_AAV2S_Sinai_2021,,CAPSD_AAV2S,,735,excluded,Target length or alphabet outside the protocol,,,,,,,
+CAR11_HUMAN_Meitlis_2020_gof,,CAR11_HUMAN,,1154,excluded,Target length or alphabet outside the protocol,,,,,,,
+CAR11_HUMAN_Meitlis_2020_lof,,CAR11_HUMAN,,1154,excluded,Target length or alphabet outside the protocol,,,,,,,
+CAS9_STRP1_Spencer_2017_positive,,CAS9_STRP1,,1368,excluded,Target length or alphabet outside the protocol,,,,,,,
+CASP3_HUMAN_Roychowdhury_2020,,CASP3_HUMAN,,258,excluded,Readout outside the protocol,,,,,,,
+CASP7_HUMAN_Roychowdhury_2020,,CASP7_HUMAN,,281,excluded,Readout outside the protocol,,,,,,,
+CATR_CHLRE_Tsuboyama_2023_2AMI,Folding stability,CATR_CHLRE,CATR_CHLRE_Tsuboyama_2023_2AMI,72,eligible,,72.0,437.0,903.0,63.0,72.0,25.0,47.0
+CBPA2_HUMAN_Tsuboyama_2023_1O6X,Folding stability,CBPA2_HUMAN,CBPA2_HUMAN_Tsuboyama_2023_1O6X,72,eligible,,72.0,360.0,997.0,54.0,71.0,19.0,53.0
+CBS_HUMAN_Sun_2020,,CBS_HUMAN,,551,excluded,Target length or alphabet outside the protocol,,,,,,,
+CBX4_HUMAN_Tsuboyama_2023_2K28,pilot,CBX4_HUMAN,CBX4_HUMAN_Tsuboyama_2023_2K28,50,excluded,Pilot assay,,,,,,,
+CCDB_ECOLI_Adkar_2012,,CCDB_ECOLI,,101,excluded,Outside the eukaryotic cohort,,,,,,,
+CCDB_ECOLI_Tripathi_2016,,CCDB_ECOLI,,101,excluded,Outside the eukaryotic cohort,,,,,,,
+CCR5_HUMAN_Gill_2023,,CCR5_HUMAN,,352,excluded,Readout outside the protocol,,,,,,,
+CD19_HUMAN_Klesmith_2019_FMC_singles,,CD19_HUMAN,,556,excluded,Target length or alphabet outside the protocol,,,,,,,
+CP2C9_HUMAN_Amorosi_2021_abundance,Protein abundance,CP2C9_HUMAN,CP2C9_HUMAN_Amorosi_2021_abundance,490,eligible,,472.0,3171.0,3168.0,445.0,421.0,242.0,230.0
+CP2C9_HUMAN_Amorosi_2021_activity,,CP2C9_HUMAN,,490,excluded,Readout outside the protocol,,,,,,,
+CSN4_MOUSE_Tsuboyama_2023_1UFM,Folding stability,CSN4_MOUSE,CSN4_MOUSE_Tsuboyama_2023_1UFM,72,eligible,,72.0,597.0,756.0,61.0,69.0,34.0,38.0
+CUE1_YEAST_Tsuboyama_2023_2MYX,Folding stability,CUE1_YEAST,CUE1_YEAST_Tsuboyama_2023_2MYX,52,eligible,,52.0,386.0,569.0,43.0,48.0,24.0,28.0
+D7PM05_CLYGR_Somermeyer_2022,Native fluorescence,D7PM05_CLYGR,D7PM05_CLYGR_Somermeyer_2022,235,excluded,Sequence family overlaps a pilot assay,,,,,,,
+DLG4_HUMAN_Faure_2021,,DLG4_HUMAN,,724,excluded,Target length or alphabet outside the protocol,,,,,,,
+DLG4_RAT_McLaughlin_2012,,DLG4_RAT,,724,excluded,Target length or alphabet outside the protocol,,,,,,,
+DN7A_SACS2_Tsuboyama_2023_1JIC,,DN7A_SACS2,,55,excluded,Outside the eukaryotic cohort,,,,,,,
+DNJA1_HUMAN_Tsuboyama_2023_2LO1,Folding stability,DNJA1_HUMAN,DNJA1_HUMAN_Tsuboyama_2023_2LO1,65,eligible,,65.0,196.0,1020.0,32.0,65.0,11.0,54.0
+DOCK1_MOUSE_Tsuboyama_2023_2M0Y,Folding stability,DOCK1_MOUSE,DOCK1_MOUSE_Tsuboyama_2023_2M0Y,66,eligible,,66.0,412.0,801.0,49.0,63.0,22.0,44.0
+DYR_ECOLI_Nguyen_2023,,DYR_ECOLI,,159,excluded,Outside the eukaryotic cohort,,,,,,,
+DYR_ECOLI_Thompson_2019,,DYR_ECOLI,,159,excluded,Outside the eukaryotic cohort,,,,,,,
+ENVZ_ECOLI_Ghose_2023,,ENVZ_ECOLI,,60,excluded,Outside the eukaryotic cohort,,,,,,,
+ENV_HV1B9_DuenasDecamp_2016,,ENV_HV1B9,,853,excluded,Target length or alphabet outside the protocol,,,,,,,
+ENV_HV1BR_Haddox_2016,,ENV_HV1BR,,861,excluded,Target length or alphabet outside the protocol,,,,,,,
+EPHB2_HUMAN_Tsuboyama_2023_1F0M,Folding stability,EPHB2_HUMAN,EPHB2_HUMAN_Tsuboyama_2023_1F0M,66,eligible,,66.0,304.0,935.0,42.0,66.0,16.0,50.0
+ERBB2_HUMAN_Elazar_2016,,ERBB2_HUMAN,,1255,excluded,Target length or alphabet outside the protocol,,,,,,,
+ESTA_BACSU_Nutschel_2020,,ESTA_BACSU,,212,excluded,Outside the eukaryotic cohort,,,,,,,
+F7YBW8_MESOW_Aakre_2015,,F7YBW8_MESOW,,93,excluded,Outside the eukaryotic cohort,,,,,,,
+F7YBW8_MESOW_Ding_2023,,F7YBW8_MESOW,,93,excluded,Outside the eukaryotic cohort,,,,,,,
+FECA_ECOLI_Tsuboyama_2023_2D1U,,FECA_ECOLI,,72,excluded,Outside the eukaryotic cohort,,,,,,,
+FKBP3_HUMAN_Tsuboyama_2023_2KFV,Folding stability,FKBP3_HUMAN,FKBP3_HUMAN_Tsuboyama_2023_2KFV,69,eligible,,69.0,621.0,616.0,65.0,59.0,36.0,33.0
+GAL4_YEAST_Kitzman_2015,,GAL4_YEAST,,881,excluded,Target length or alphabet outside the protocol,,,,,,,
+GCN4_YEAST_Staller_2018,,GCN4_YEAST,,281,excluded,Readout outside the protocol,,,,,,,
+GDIA_HUMAN_Silverstein_2021,,GDIA_HUMAN,,447,excluded,Readout outside the protocol,,,,,,,
+GFP_AEQVI_Sarkisyan_2016,pilot,GFP_AEQVI,D7PM05_CLYGR_Somermeyer_2022,238,excluded,Pilot assay,,,,,,,
+GLPA_HUMAN_Elazar_2016,,GLPA_HUMAN,,150,excluded,Readout outside the protocol,,,,,,,
+GRB2_HUMAN_Faure_2021,,GRB2_HUMAN,,217,excluded,Readout outside the protocol,,,,,,,
+HCP_LAMBD_Tsuboyama_2023_2L6Q,,HCP_LAMBD,,55,excluded,Outside the eukaryotic cohort,,,,,,,
+HECD1_HUMAN_Tsuboyama_2023_3DKM,Folding stability,HECD1_HUMAN,HECD1_HUMAN_Tsuboyama_2023_3DKM,72,eligible,,70.0,619.0,619.0,55.0,59.0,37.0,33.0
+HEM3_HUMAN_Loggerenberg_2023,,HEM3_HUMAN,,361,excluded,Readout outside the protocol,,,,,,,
+HIS7_YEAST_Pokusaeva_2019,,HIS7_YEAST,,220,excluded,Readout outside the protocol,,,,,,,
+HMDH_HUMAN_Jiang_2019,,HMDH_HUMAN,,888,excluded,Target length or alphabet outside the protocol,,,,,,,
+HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,,HSP82_YEAST,,709,excluded,Target length or alphabet outside the protocol,,,,,,,
+HSP82_YEAST_Flynn_2019,,HSP82_YEAST,,709,excluded,Target length or alphabet outside the protocol,,,,,,,
+HSP82_YEAST_Mishra_2016,,HSP82_YEAST,,709,excluded,Target length or alphabet outside the protocol,,,,,,,
+HXK4_HUMAN_Gersing_2022_activity,,HXK4_HUMAN,,465,excluded,Readout outside the protocol,,,,,,,
+HXK4_HUMAN_Gersing_2023_abundance,Protein abundance,HXK4_HUMAN,HXK4_HUMAN_Gersing_2023_abundance,465,eligible,,462.0,2629.0,5765.0,411.0,457.0,126.0,336.0
+I6TAH8_I68A0_Doud_2015,,I6TAH8_I68A0,,498,excluded,Outside the eukaryotic cohort,,,,,,,
+IF1_ECOLI_Kelsic_2016,,IF1_ECOLI,,72,excluded,Outside the eukaryotic cohort,,,,,,,
+ILF3_HUMAN_Tsuboyama_2023_2L33,Folding stability,ILF3_HUMAN,ILF3_HUMAN_Tsuboyama_2023_2L33,71,eligible,,71.0,322.0,1007.0,53.0,71.0,15.0,56.0
+ISDH_STAAW_Tsuboyama_2023_2LHR,,ISDH_STAAW,,55,excluded,Outside the eukaryotic cohort,,,,,,,
+KCNE1_HUMAN_Muhammad_2023_expression,Protein abundance,KCNE1_HUMAN,KCNE1_HUMAN_Muhammad_2023_expression,129,eligible,,126.0,529.0,1809.0,86.0,125.0,23.0,103.0
+KCNE1_HUMAN_Muhammad_2023_function,,KCNE1_HUMAN,,129,excluded,Readout outside the protocol,,,,,,,
+KCNH2_HUMAN_Kozek_2020,,KCNH2_HUMAN,,1159,excluded,Target length or alphabet outside the protocol,,,,,,,
+KCNJ2_MOUSE_Coyote-Maestas_2022_function,,KCNJ2_MOUSE,,428,excluded,Readout outside the protocol,,,,,,,
+KCNJ2_MOUSE_Coyote-Maestas_2022_surface,Protein abundance,KCNJ2_MOUSE,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,428,eligible,,390.0,3456.0,3458.0,388.0,369.0,187.0,203.0
+KKA2_KLEPN_Melnikov_2014,,KKA2_KLEPN,,264,excluded,Outside the eukaryotic cohort,,,,,,,
+LGK_LIPST_Klesmith_2015,,LGK_LIPST,,439,excluded,Readout outside the protocol,,,,,,,
+LYAM1_HUMAN_Elazar_2016,,LYAM1_HUMAN,,372,excluded,Readout outside the protocol,,,,,,,
+MAFG_MOUSE_Tsuboyama_2023_1K1V,Folding stability,MAFG_MOUSE,MAFG_MOUSE_Tsuboyama_2023_1K1V,41,eligible,,41.0,288.0,474.0,34.0,37.0,14.0,27.0
+MBD11_ARATH_Tsuboyama_2023_6ACV,Folding stability,MBD11_ARATH,MBD11_ARATH_Tsuboyama_2023_6ACV,66,eligible,,65.0,248.0,903.0,33.0,61.0,14.0,51.0
+MET_HUMAN_Estevam_2023,,MET_HUMAN,,287,excluded,Readout outside the protocol,,,,,,,
+MK01_HUMAN_Brenan_2016,,MK01_HUMAN,,360,excluded,Readout outside the protocol,,,,,,,
+MLAC_ECOLI_MacRae_2023,,MLAC_ECOLI,,211,excluded,Outside the eukaryotic cohort,,,,,,,
+MSH2_HUMAN_Jia_2020,,MSH2_HUMAN,,934,excluded,Target length or alphabet outside the protocol,,,,,,,
+MTH3_HAEAE_RockahShmuel_2015,,MTH3_HAEAE,,330,excluded,Outside the eukaryotic cohort,,,,,,,
+MTHR_HUMAN_Weile_2021,,MTHR_HUMAN,,656,excluded,Target length or alphabet outside the protocol,,,,,,,
+MYO3_YEAST_Tsuboyama_2023_2BTT,Folding stability,MYO3_YEAST,DOCK1_MOUSE_Tsuboyama_2023_2M0Y,61,eligible,,61.0,434.0,513.0,54.0,53.0,31.0,30.0
+NCAP_I34A1_Doud_2015,,NCAP_I34A1,,498,excluded,Outside the eukaryotic cohort,,,,,,,
+NKX31_HUMAN_Tsuboyama_2023_2L9R,Folding stability,NKX31_HUMAN,NKX31_HUMAN_Tsuboyama_2023_2L9R,61,eligible,,61.0,494.0,655.0,54.0,57.0,24.0,37.0
+NPC1_HUMAN_Erwood_2022_HEK293T,,NPC1_HUMAN,,1278,excluded,Target length or alphabet outside the protocol,,,,,,,
+NPC1_HUMAN_Erwood_2022_RPE1,,NPC1_HUMAN,,1278,excluded,Target length or alphabet outside the protocol,,,,,,,
+NRAM_I33A0_Jiang_2016,,NRAM_I33A0,,453,excluded,Outside the eukaryotic cohort,,,,,,,
+NUD15_HUMAN_Suiter_2020,,NUD15_HUMAN,,164,excluded,Readout outside the protocol,,,,,,,
+NUSA_ECOLI_Tsuboyama_2023_1WCL,,NUSA_ECOLI,,69,excluded,Outside the eukaryotic cohort,,,,,,,
+NUSG_MYCTU_Tsuboyama_2023_2MI6,,NUSG_MYCTU,,55,excluded,Outside the eukaryotic cohort,,,,,,,
+OBSCN_HUMAN_Tsuboyama_2023_1V1C,Folding stability,OBSCN_HUMAN,OBSCN_HUMAN_Tsuboyama_2023_1V1C,65,eligible,,65.0,477.0,736.0,53.0,60.0,25.0,40.0
+ODP2_GEOSE_Tsuboyama_2023_1W4G,,ODP2_GEOSE,,44,excluded,Outside the eukaryotic cohort,,,,,,,
+OPSD_HUMAN_Wan_2019,Protein abundance,OPSD_HUMAN,OPSD_HUMAN_Wan_2019,348,excluded,Too few residues with sufficient single substitutions,2.0,4.0,8.0,1.0,2.0,1.0,1.0
+OTC_HUMAN_Lo_2023,,OTC_HUMAN,,354,excluded,Readout outside the protocol,,,,,,,
+OTU7A_HUMAN_Tsuboyama_2023_2L2D,Folding stability,OTU7A_HUMAN,OTU7A_HUMAN_Tsuboyama_2023_2L2D,42,eligible,,41.0,198.0,435.0,34.0,36.0,15.0,26.0
+OXDA_RHOTO_Vanella_2023_activity,,OXDA_RHOTO,,364,excluded,Readout outside the protocol,,,,,,,
+OXDA_RHOTO_Vanella_2023_expression,Protein abundance,OXDA_RHOTO,OXDA_RHOTO_Vanella_2023_expression,364,eligible,,364.0,1329.0,5440.0,304.0,364.0,46.0,318.0
+P53_HUMAN_Giacomelli_2018_Null_Etoposide,,P53_HUMAN,,393,excluded,Readout outside the protocol,,,,,,,
+P53_HUMAN_Giacomelli_2018_Null_Nutlin,,P53_HUMAN,,393,excluded,Readout outside the protocol,,,,,,,
+P53_HUMAN_Giacomelli_2018_WT_Nutlin,,P53_HUMAN,,393,excluded,Readout outside the protocol,,,,,,,
+P53_HUMAN_Kotler_2018,,P53_HUMAN,,393,excluded,Readout outside the protocol,,,,,,,
+P84126_THETH_Chan_2017,,P84126_THETH,,254,excluded,Outside the eukaryotic cohort,,,,,,,
+PABP_YEAST_Melamed_2013,,PABP_YEAST,,577,excluded,Target length or alphabet outside the protocol,,,,,,,
+PAI1_HUMAN_Huttinger_2021,,PAI1_HUMAN,,402,excluded,Readout outside the protocol,,,,,,,
+PA_I34A1_Wu_2015,,PA_I34A1,,716,excluded,Target length or alphabet outside the protocol,,,,,,,
+PHOT_CHLRE_Chen_2023,,PHOT_CHLRE,,118,excluded,Readout outside the protocol,,,,,,,
+PIN1_HUMAN_Tsuboyama_2023_1I6C,Folding stability,PIN1_HUMAN,D7PM05_CLYGR_Somermeyer_2022,39,excluded,Sequence family overlaps a pilot assay,,,,,,,
+PITX2_HUMAN_Tsuboyama_2023_2L7M,Folding stability,PITX2_HUMAN,NKX31_HUMAN_Tsuboyama_2023_2L9R,52,eligible,,52.0,295.0,643.0,42.0,49.0,18.0,34.0
+PKN1_HUMAN_Tsuboyama_2023_1URF,Folding stability,PKN1_HUMAN,PKN1_HUMAN_Tsuboyama_2023_1URF,71,eligible,,71.0,343.0,958.0,56.0,71.0,17.0,54.0
+POLG_CXB3N_Mattenberger_2021,,POLG_CXB3N,,2185,excluded,Target length or alphabet outside the protocol,,,,,,,
+POLG_DEN26_Suphatrakul_2023,,POLG_DEN26,,900,excluded,Target length or alphabet outside the protocol,,,,,,,
+POLG_HCVJF_Qi_2014,,POLG_HCVJF,,3033,excluded,Target length or alphabet outside the protocol,,,,,,,
+POLG_PESV_Tsuboyama_2023_2MXD,,POLG_PESV,,53,excluded,Outside the eukaryotic cohort,,,,,,,
+PPARG_HUMAN_Majithia_2016,,PPARG_HUMAN,,505,excluded,Readout outside the protocol,,,,,,,
+PPM1D_HUMAN_Miller_2022,,PPM1D_HUMAN,,605,excluded,Target length or alphabet outside the protocol,,,,,,,
+PR40A_HUMAN_Tsuboyama_2023_1UZC,Folding stability,PR40A_HUMAN,PR40A_HUMAN_Tsuboyama_2023_1UZC,63,eligible,,63.0,205.0,958.0,42.0,63.0,13.0,50.0
+PRKN_HUMAN_Clausen_2023,,PRKN_HUMAN,,465,excluded,Readout outside the protocol,,,,,,,
+PSAE_PICP2_Tsuboyama_2023_1PSE,,PSAE_PICP2,,68,excluded,Outside the eukaryotic cohort,,,,,,,
+PTEN_HUMAN_Matreyek_2021,Protein abundance,PTEN_HUMAN,PTEN_HUMAN_Matreyek_2021,403,eligible,,360.0,2519.0,2512.0,348.0,335.0,171.0,189.0
+PTEN_HUMAN_Mighell_2018,,PTEN_HUMAN,,403,excluded,Readout outside the protocol,,,,,,,
+Q2N0S5_9HIV1_Haddox_2018,,Q2N0S5_9HIV1,,860,excluded,Target length or alphabet outside the protocol,,,,,,,
+Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,,Q53Z42_HUMAN,,365,excluded,Readout outside the protocol,,,,,,,
+Q53Z42_HUMAN_McShan_2019_expression,Protein abundance,Q53Z42_HUMAN,Q53Z42_HUMAN_McShan_2019_expression,365,eligible,,180.0,1675.0,1669.0,175.0,175.0,94.0,86.0
+Q59976_STRSQ_Romero_2015,,Q59976_STRSQ,,501,excluded,Outside the eukaryotic cohort,,,,,,,
+Q6WV12_9MAXI_Somermeyer_2022,Native fluorescence,Q6WV12_9MAXI,Q6WV12_9MAXI_Somermeyer_2022,222,eligible,,164.0,448.0,516.0,135.0,137.0,82.0,82.0
+Q837P4_ENTFA_Meier_2023,,Q837P4_ENTFA,,589,excluded,Target length or alphabet outside the protocol,,,,,,,
+Q837P5_ENTFA_Meier_2023,,Q837P5_ENTFA,,571,excluded,Target length or alphabet outside the protocol,,,,,,,
+Q8WTC7_9CNID_Somermeyer_2022,Native fluorescence,Q8WTC7_9CNID,D7PM05_CLYGR_Somermeyer_2022,238,excluded,Sequence family overlaps a pilot assay,,,,,,,
+R1AB_SARS2_Flynn_2022,,R1AB_SARS2,,306,excluded,Outside the eukaryotic cohort,,,,,,,
+RAD_ANTMA_Tsuboyama_2023_2CJJ,Folding stability,RAD_ANTMA,RAD_ANTMA_Tsuboyama_2023_2CJJ,54,eligible,,50.0,290.0,471.0,41.0,45.0,25.0,25.0
+RAF1_HUMAN_Zinkus-Boltz_2019,,RAF1_HUMAN,,648,excluded,Target length or alphabet outside the protocol,,,,,,,
+RASH_HUMAN_Bandaru_2017,,RASH_HUMAN,,189,excluded,Readout outside the protocol,,,,,,,
+RASK_HUMAN_Weng_2022_abundance,,RASK_HUMAN,,188,excluded,Readout outside the protocol,,,,,,,
+RASK_HUMAN_Weng_2022_binding-DARPin_K55,,RASK_HUMAN,,188,excluded,Readout outside the protocol,,,,,,,
+RBP1_HUMAN_Tsuboyama_2023_2KWH,Folding stability,RBP1_HUMAN,MAFG_MOUSE_Tsuboyama_2023_1K1V,52,eligible,,52.0,429.0,546.0,51.0,49.0,21.0,31.0
+RCD1_ARATH_Tsuboyama_2023_5OAO,Folding stability,RCD1_ARATH,RCD1_ARATH_Tsuboyama_2023_5OAO,57,eligible,,57.0,394.0,594.0,51.0,56.0,26.0,31.0
+RCRO_LAMBD_Tsuboyama_2023_1ORC,,RCRO_LAMBD,,63,excluded,Outside the eukaryotic cohort,,,,,,,
+RD23A_HUMAN_Tsuboyama_2023_1IFY,Folding stability,RD23A_HUMAN,RD23A_HUMAN_Tsuboyama_2023_1IFY,44,eligible,,44.0,366.0,432.0,38.0,39.0,22.0,22.0
+RDRP_I33A0_Li_2023,,RDRP_I33A0,,757,excluded,Target length or alphabet outside the protocol,,,,,,,
+REV_HV1H2_Fernandes_2016,,REV_HV1H2,,116,excluded,Outside the eukaryotic cohort,,,,,,,
+RFAH_ECOLI_Tsuboyama_2023_2LCL,,RFAH_ECOLI,,55,excluded,Outside the eukaryotic cohort,,,,,,,
+RL20_AQUAE_Tsuboyama_2023_1GYZ,,RL20_AQUAE,,59,excluded,Outside the eukaryotic cohort,,,,,,,
+RL40A_YEAST_Mavor_2016,,RL40A_YEAST,,128,excluded,Readout outside the protocol,,,,,,,
+RL40A_YEAST_Roscoe_2013,,RL40A_YEAST,,128,excluded,Readout outside the protocol,,,,,,,
+RL40A_YEAST_Roscoe_2014,,RL40A_YEAST,,128,excluded,Readout outside the protocol,,,,,,,
+RNC_ECOLI_Weeks_2023,,RNC_ECOLI,,226,excluded,Outside the eukaryotic cohort,,,,,,,
+RPC1_BP434_Tsuboyama_2023_1R69,,RPC1_BP434,,61,excluded,Outside the eukaryotic cohort,,,,,,,
+RPC1_LAMBD_Li_2019_high-expression,,RPC1_LAMBD,,237,excluded,Outside the eukaryotic cohort,,,,,,,
+RPC1_LAMBD_Li_2019_low-expression,,RPC1_LAMBD,,237,excluded,Outside the eukaryotic cohort,,,,,,,
+RS15_GEOSE_Tsuboyama_2023_1A32,,RS15_GEOSE,,63,excluded,Outside the eukaryotic cohort,,,,,,,
+S22A1_HUMAN_Yee_2023_abundance,,S22A1_HUMAN,,553,excluded,Target length or alphabet outside the protocol,,,,,,,
+S22A1_HUMAN_Yee_2023_activity,,S22A1_HUMAN,,553,excluded,Target length or alphabet outside the protocol,,,,,,,
+SAV1_MOUSE_Tsuboyama_2023_2YSB,Folding stability,SAV1_MOUSE,D7PM05_CLYGR_Somermeyer_2022,43,excluded,Sequence family overlaps a pilot assay,,,,,,,
+SBI_STAAM_Tsuboyama_2023_2JVG,,SBI_STAAM,,56,excluded,Outside the eukaryotic cohort,,,,,,,
+SC6A4_HUMAN_Young_2021,,SC6A4_HUMAN,,630,excluded,Target length or alphabet outside the protocol,,,,,,,
+SCIN_STAAR_Tsuboyama_2023_2QFF,,SCIN_STAAR,,70,excluded,Outside the eukaryotic cohort,,,,,,,
+SCN5A_HUMAN_Glazer_2019,,SCN5A_HUMAN,,2016,excluded,Target length or alphabet outside the protocol,,,,,,,
+SDA_BACSU_Tsuboyama_2023_1PV0,,SDA_BACSU,,44,excluded,Outside the eukaryotic cohort,,,,,,,
+SERC_HUMAN_Xie_2023,,SERC_HUMAN,,370,excluded,Readout outside the protocol,,,,,,,
+SHOC2_HUMAN_Kwon_2022,,SHOC2_HUMAN,,582,excluded,Target length or alphabet outside the protocol,,,,,,,
+SOX30_HUMAN_Tsuboyama_2023_7JJK,Folding stability,SOX30_HUMAN,SOX30_HUMAN_Tsuboyama_2023_7JJK,57,eligible,,56.0,506.0,502.0,53.0,54.0,30.0,26.0
+SPA_STAAU_Tsuboyama_2023_1LP1,,SPA_STAAU,,55,excluded,Outside the eukaryotic cohort,,,,,,,
+SPG1_STRSG_Olson_2014,,SPG1_STRSG,,448,excluded,Outside the eukaryotic cohort,,,,,,,
+SPG1_STRSG_Wu_2016,,SPG1_STRSG,,448,excluded,Outside the eukaryotic cohort,,,,,,,
+SPG2_STRSG_Tsuboyama_2023_5UBS,,SPG2_STRSG,,56,excluded,Outside the eukaryotic cohort,,,,,,,
+SPIKE_SARS2_Starr_2020_binding,,SPIKE_SARS2,,1273,excluded,Target length or alphabet outside the protocol,,,,,,,
+SPIKE_SARS2_Starr_2020_expression,,SPIKE_SARS2,,1273,excluded,Target length or alphabet outside the protocol,,,,,,,
+SPTN1_CHICK_Tsuboyama_2023_1TUD,Folding stability,SPTN1_CHICK,SPTN1_CHICK_Tsuboyama_2023_1TUD,60,eligible,,60.0,251.0,800.0,40.0,60.0,16.0,44.0
+SQSTM_MOUSE_Tsuboyama_2023_2RRU,Folding stability,SQSTM_MOUSE,SQSTM_MOUSE_Tsuboyama_2023_2RRU,40,eligible,,40.0,356.0,351.0,37.0,34.0,20.0,20.0
+SR43C_ARATH_Tsuboyama_2023_2N88,Folding stability,SR43C_ARATH,CBX4_HUMAN_Tsuboyama_2023_2K28,48,excluded,Sequence family overlaps a pilot assay,,,,,,,
+SRBS1_HUMAN_Tsuboyama_2023_2O2W,Folding stability,SRBS1_HUMAN,BBC1_YEAST_Tsuboyama_2023_1TG0,67,eligible,,67.0,430.0,781.0,50.0,65.0,25.0,42.0
+SRC_HUMAN_Ahler_2019,,SRC_HUMAN,,536,excluded,Target length or alphabet outside the protocol,,,,,,,
+SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,,SRC_HUMAN,,536,excluded,Target length or alphabet outside the protocol,,,,,,,
+SRC_HUMAN_Nguyen_2022,,SRC_HUMAN,,536,excluded,Target length or alphabet outside the protocol,,,,,,,
+SUMO1_HUMAN_Weile_2017,,SUMO1_HUMAN,,101,excluded,Readout outside the protocol,,,,,,,
+SYUA_HUMAN_Newberry_2020,,SYUA_HUMAN,,140,excluded,Readout outside the protocol,,,,,,,
+TADBP_HUMAN_Bolognesi_2019,,TADBP_HUMAN,,414,excluded,Readout outside the protocol,,,,,,,
+TAT_HV1BR_Fernandes_2016,,TAT_HV1BR,,86,excluded,Outside the eukaryotic cohort,,,,,,,
+TCRG1_MOUSE_Tsuboyama_2023_1E0L,Folding stability,TCRG1_MOUSE,OXDA_RHOTO_Vanella_2023_expression,37,eligible,,34.0,164.0,456.0,24.0,29.0,6.0,28.0
+THO1_YEAST_Tsuboyama_2023_2WQG,Folding stability,THO1_YEAST,THO1_YEAST_Tsuboyama_2023_2WQG,41,eligible,,38.0,240.0,404.0,30.0,33.0,17.0,21.0
+TNKS2_HUMAN_Tsuboyama_2023_5JRT,Folding stability,TNKS2_HUMAN,TNKS2_HUMAN_Tsuboyama_2023_5JRT,59,eligible,,59.0,485.0,633.0,49.0,57.0,28.0,31.0
+TPK1_HUMAN_Weile_2017,,TPK1_HUMAN,,243,excluded,Readout outside the protocol,,,,,,,
+TPMT_HUMAN_Matreyek_2018,pilot,TPMT_HUMAN,TPMT_HUMAN_Matreyek_2018,245,excluded,Pilot assay,,,,,,,
+TPOR_HUMAN_Bridgford_2020,,TPOR_HUMAN,,635,excluded,Target length or alphabet outside the protocol,,,,,,,
+TRPC_SACS2_Chan_2017,,TRPC_SACS2,,248,excluded,Outside the eukaryotic cohort,,,,,,,
+TRPC_THEMA_Chan_2017,,TRPC_THEMA,,252,excluded,Outside the eukaryotic cohort,,,,,,,
+UBC9_HUMAN_Weile_2017,,UBC9_HUMAN,,159,excluded,Readout outside the protocol,,,,,,,
+UBE4B_HUMAN_Tsuboyama_2023_3L1X,Folding stability,UBE4B_HUMAN,UBE4B_HUMAN_Tsuboyama_2023_3L1X,69,eligible,,69.0,542.0,576.0,60.0,57.0,39.0,30.0
+UBE4B_MOUSE_Starita_2013,,UBE4B_MOUSE,,1173,excluded,Target length or alphabet outside the protocol,,,,,,,
+UBR5_HUMAN_Tsuboyama_2023_1I2T,Folding stability,UBR5_HUMAN,UBR5_HUMAN_Tsuboyama_2023_1I2T,58,eligible,,58.0,411.0,683.0,52.0,55.0,23.0,35.0
+VG08_BPP22_Tsuboyama_2023_2GP8,,VG08_BPP22,,40,excluded,Outside the eukaryotic cohort,,,,,,,
+VILI_CHICK_Tsuboyama_2023_1YU5,Folding stability,VILI_CHICK,VILI_CHICK_Tsuboyama_2023_1YU5,65,eligible,,65.0,548.0,654.0,57.0,59.0,30.0,35.0
+VKOR1_HUMAN_Chiasson_2020_abundance,Protein abundance,VKOR1_HUMAN,VKOR1_HUMAN_Chiasson_2020_abundance,163,eligible,,161.0,1347.0,1346.0,156.0,152.0,82.0,79.0
+VKOR1_HUMAN_Chiasson_2020_activity,,VKOR1_HUMAN,,163,excluded,Readout outside the protocol,,,,,,,
+VRPI_BPT7_Tsuboyama_2023_2WNM,,VRPI_BPT7,,56,excluded,Outside the eukaryotic cohort,,,,,,,
+YAIA_ECOLI_Tsuboyama_2023_2KVT,,YAIA_ECOLI,,52,excluded,Outside the eukaryotic cohort,,,,,,,
+YAP1_HUMAN_Araya_2012,,YAP1_HUMAN,,504,excluded,Readout outside the protocol,,,,,,,
+YNZC_BACSU_Tsuboyama_2023_2JVD,,YNZC_BACSU,,39,excluded,Outside the eukaryotic cohort,,,,,,,

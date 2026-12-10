@@ -1,0 +1,27 @@
+{
+  "release": "https://doi.org/10.5281/zenodo.15293562",
+  "reference_md5": "c434631737013fceb56efc98056151e0",
+  "archive_md5": "ca1a4d46941ef33cc972245347118c7d",
+  "selection": "Human or other eukaryotic direct abundance, folding stability, or native fluorescent protein readout",
+  "excluded_pilot_assays": [
+    "CBX4_HUMAN_Tsuboyama_2023_2K28",
+    "GFP_AEQVI_Sarkisyan_2016",
+    "TPMT_HUMAN_Matreyek_2018"
+  ],
+  "maximum_target_length": 512,
+  "family_definition": "Connected components of shared UniProt IDs or local BLOSUM62 alignment matches",
+  "minimum_aligned_pair_identity": 0.3,
+  "minimum_shorter_sequence_coverage": 0.8,
+  "minimum_labelled_singles_per_residue": 5,
+  "minimum_residues_per_assay": 30,
+  "minimum_residues_per_class_per_assay": 5,
+  "sensitivity_label": "ProteinGym bin 0 in at least half of measured single substitutions at the residue",
+  "primary_predictor": "Negative masked-prediction entropy from biohub/ESMC-300M-hf at 5554e4b3ab19eb66f04d7ff8e8c2d36c69b52fa0",
+  "independent_baseline": "Negative unweighted mean BLOSUM62 of all 19 alternatives to the wild-type residue",
+  "primary_endpoint": "Substitution-counted AUROC minus AUROC with equal weight per residue within each class, using identical rows",
+  "secondary_endpoint": "One-outcome-per-residue AUROC and its paired difference from within-class equal weighting",
+  "assay_uncertainty": "Paired percentile bootstrap over residues",
+  "cross_assay_summary": "Average assay shifts within each sequence family and display each equally weighted family",
+  "bootstrap_draws": 1000,
+  "random_seed": 0
+}
