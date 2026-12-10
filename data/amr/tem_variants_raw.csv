@@ -1,0 +1,283 @@
+variant,tem_number,accession,phenotype,phenotype_uncertain,class,functional_info,n_mutations,mutations,signal_peptide_changes,seq_length,status
+TEM-1,1,AAP20891,2b,False,narrow_spectrum,broad spectrum,0,,,286,ok
+TEM-2,2,CAJ85677,2b,False,narrow_spectrum,broad spectrum,1,Q39K,,286,ok
+TEM-3,3,SAQ02853,2be,False,esbl,ESBL,3,Q39K;E104K;G238S,,286,ok
+TEM-4,4,CDR98216,2be,False,esbl,ESBL,3,E104K;G238S;T265M,signal:L19F,286,ok
+TEM-5,5,WP_109963600,2be,False,esbl,ESBL,3,R164S;A237T;E240K,,286,ok
+TEM-6,6,CAA41038,2be,False,esbl,ESBL,2,E104K;R164H,,286,ok
+TEM-7,7,WP_109874025,2be,False,esbl,ESBL,2,Q39K;R164S,,286,ok
+TEM-8,8,CAA46344,2be,False,esbl,ESBL,4,Q39K;E104K;R164S;G238S,,286,ok
+TEM-9,9,APG33178,2be,False,esbl,ESBL,3,E104K;R164S;T265M,signal:L19F,286,ok
+TEM-10,10,EFJ83682,2be,False,esbl,ESBL,2,R164S;E240K,,286,ok
+TEM-11,11,AKC98298,2be,False,esbl,ESBL,2,Q39K;R164H,,286,ok
+TEM-12,12,KJO56189,2be,False,esbl,ESBL,1,R164S,,286,ok
+TEM-13,13,Assigned,2b,False,narrow_spectrum,broad spectrum,0,,,0,no_sequence
+TEM-14,14,—,,False,unknown,,0,,,0,no_sequence
+TEM-15,15,KLP91446,2be,False,esbl,ESBL,2,E104K;G238S,,286,ok
+TEM-16,16,CAA46346,2be,False,esbl,ESBL,3,Q39K;E104K;R164H,,286,ok
+TEM-17,17,CAA74912,2be,False,esbl,ESBL,1,E104K,,286,ok
+TEM-18,18,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-19,19,AFN21551,2be,False,esbl,ESBL,1,G238S,,286,ok
+TEM-20,20,ACB22021,2be,False,esbl,ESBL,2,M182T;G238S,,286,ok
+TEM-21,21,CAA76794,2be,False,esbl,ESBL,4,Q39K;E104K;H153R;G238S,,286,ok
+TEM-22,22,CAA76795,2be,False,esbl,ESBL,4,Q39K;E104K;A237G;G238S,,286,ok
+TEM-23,23,—,,False,unknown,,0,,,0,no_sequence
+TEM-24,24,CCG28759,2be,False,esbl,ESBL,5,Q39K;E104K;R164S;A237T;E240K,,286,ok
+TEM-25,25,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-26,26,KLG19745,2be,False,esbl,ESBL,2,E104K;R164S,,286,ok
+TEM-27,27,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-28,28,AAC32891,2be,False,esbl,ESBL,2,R164H;E240K,,286,ok
+TEM-29,29,CAA76796,2be,False,esbl,ESBL,1,R164H,,286,ok
+TEM-30,30,CAD24670,2br,False,irt,broad spectrum,1,R244S,,286,ok
+TEM-31,31,ARF45649,2br,False,irt,broad spectrum,1,R244C,,286,ok
+TEM-32,32,CTA52364,2br,False,irt,broad spectrum,2,M69I;M182T,,286,ok
+TEM-33,33,ADL13944,2br,False,irt,broad spectrum,1,M69L,,286,ok
+TEM-34,34,AGQ50511,2br,False,irt,broad spectrum,1,M69V,,286,ok
+TEM-35,35,AKA60778,2br,False,irt,broad spectrum,2,M69L;N276D,,286,ok
+TEM-36,36,APT65830,2br,False,irt,broad spectrum,2,M69V;N276D,,286,ok
+TEM-37,37,HAH6232254,2br,False,irt,broad spectrum,2,M69I;N276D,,286,ok
+TEM-38,38,Assigned,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-39,39,QDO66746,2br,False,irt,broad spectrum,3,M69L;W165R;N276D,,286,ok
+TEM-40,40,CBX53726,2br,False,irt,broad spectrum,1,M69I,,286,ok
+TEM-41,41,Withdrawn,,False,unknown,,0,,,0,no_sequence
+TEM-42,42,—,,False,unknown,,0,,,0,no_sequence
+TEM-43,43,AAC32889,2be,False,esbl,ESBL,3,E104K;R164H;M182T,,286,ok
+TEM-44,44,Assigned,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-45,45,CAA64682,2br,False,irt,broad spectrum,2,M69L;R275Q,,286,ok
+TEM-46,46,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-47,47,CAA71322,2be,False,esbl,ESBL,3,G238S;E240K;T265M,,286,ok
+TEM-48,48,CAA71323,2be,False,esbl,ESBL,3,G238S;E240K;T265M,signal:L19F,286,ok
+TEM-49,49,CAA71324,2be,False,esbl,ESBL,4,G238S;E240K;T265M;S268G,signal:L19F,286,ok
+TEM-50,50,Assigned,2ber,False,esbl_irt,ESBL + IRT,0,,,0,no_sequence
+TEM-51,51,Assigned,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-52,52,AEC32455,2be,False,esbl,ESBL,3,E104K;M182T;G238S,,286,ok
+TEM-53,53,AAD22538,2be,False,esbl,ESBL,1,R164S,signal:L19F,286,ok
+TEM-54,54,AAD22539,2br,False,irt,broad spectrum,1,R244L,,286,ok
+TEM-55,55,ABB97007,2b,False,narrow_spectrum,broad spectrum,1,G218E,,286,ok
+TEM-56,56,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-57,57,ACJ43254,2b,False,narrow_spectrum,broad spectrum,1,G92D,,286,ok
+TEM-58,58,Assigned,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-59,59,—,,False,unknown,,0,,,0,no_sequence
+TEM-60,60,AAC05975,2be,False,esbl,ESBL,7,Q39K;L51P;E104K;R164S;A187R;S223C;F230L,,286,ok
+TEM-61,61,BCD58813,2be,False,esbl,ESBL,3,Q39K;R164H;E240K,,286,ok
+TEM-62,62,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-63,63,AAK17194,2be,False,esbl,ESBL,3,E104K;R164S;M182T,signal:L19F,286,ok
+TEM-64,64,—,,False,unknown,,0,,,0,no_sequence
+TEM-65,65,—,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-66,66,—,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-67,67,AAD33116,2br,False,irt,broad spectrum,2,Q39K;R244C,signal:L19I,286,ok
+TEM-68,68,CAB92324,2ber,False,esbl_irt,ESBL,4,G238S;E240K;T265M;R275L,,286,ok
+TEM-69,69,Withdrawn,,False,unknown,,0,,,0,no_sequence
+TEM-70,70,AAF01046,,True,unknown,,1,R204Q,,286,ok
+TEM-71,71,AAL03985,2be,False,esbl,ESBL,2,G238S;E240K,,286,ok
+TEM-72,72,AAF19151,2be,False,esbl,ESBL,4,Q39K;M182T;G238S;E240K,,286,ok
+TEM-73,73,—,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-74,74,—,2br,False,irt,broad spectrum,0,,,0,no_sequence
+TEM-75,75,—,,False,unknown,,0,,,0,no_sequence
+TEM-76,76,AAF05613,2br,False,irt,broad spectrum,1,S130G,,286,ok
+TEM-77,77,AAF05614,2br,False,irt,broad spectrum,2,M69L;R244S,,286,ok
+TEM-78,78,AAF05612,2br,False,irt,broad spectrum,3,M69V;W165R;N276D,,286,ok
+TEM-79,79,AAF05611,2br,False,irt,broad spectrum,1,R244G,,286,ok
+TEM-80,80,AAM15527,2br,False,irt,broad spectrum,3,M69L;I127V;N276D,,286,ok
+TEM-81,81,AAL29433,2br,False,irt,broad spectrum,2,M69L;I127V,,286,ok
+TEM-82,82,AAL29434,2br,False,irt,broad spectrum,2,M69V;R275Q,,286,ok
+TEM-83,83,AAL29435,2br,False,irt,broad spectrum,3,M69L;W165C;R275Q,,286,ok
+TEM-84,84,AAL29436,2br,False,irt,broad spectrum,1,N276D,,286,ok
+TEM-85,85,CAC43229,2be,False,esbl,ESBL,3,R164S;E240K;T265M,signal:L19F,286,ok
+TEM-86,86,CAC43230,2be,False,esbl,ESBL,4,R164S;A237T;E240K;T265M,signal:L19F,286,ok
+TEM-87,87,AAG44570,2be,False,esbl,ESBL,4,E104K;D163H;R164C;M182T,signal:Q4K,286,ok
+TEM-88,88,AAK14792,2be,False,esbl,ESBL,4,E104K;M182T;G196D;G238S,,286,ok
+TEM-89,89,—,,False,unknown,,0,,,0,no_sequence
+TEM-90,90,AAK30619,2b,False,narrow_spectrum,broad spectrum,1,D115G,,286,ok
+TEM-91,91,BAB16308,2be,False,esbl,ESBL,3,R164C;M182T;E240K,,286,ok
+TEM-92,92,AAF66653,2be,False,esbl,ESBL,3,E104K;M182T;G238S,signal:Q4K,286,ok
+TEM-93,93,CAC85660,2be,False,esbl,ESBL,3,M182T;G238S;E240K,,286,ok
+TEM-94,94,CAC85661,2be,False,esbl,ESBL,4,E104K;M182T;G238S;T265M,signal:L19F,286,ok
+TEM-95,95,CAC67290,2b,False,narrow_spectrum,broad spectrum,1,P145A,,286,ok
+TEM-96,96,AAM22276,,True,unknown,,1,D163G,,286,ok
+TEM-97,97,AAK85244,,False,unknown,,2,M69V;H289L,signal:S2D;signal:I3P,286,ok
+TEM-98,98,AAK85245,,False,unknown,,1,H289L,signal:S2D;signal:I3P,286,ok
+TEM-99,99,AAK85243,,False,unknown,,2,R244S;H289L,signal:S2D;signal:I3P,286,ok
+TEM-100,100,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-101,101,AAM18924,2be,False,esbl,ESBL,4,Q39K;G238S;E240K;A280V,,286,ok
+TEM-102,102,AAK82652,2be,False,esbl,ESBL,3,H26R;A184V;L250V,signal:A23V,286,ok
+TEM-103,103,EAC0197234,2br,False,irt,broad spectrum,1,R275L,,286,ok
+TEM-104,104,ADI77428,,True,unknown,,1,A280V,,286,ok
+TEM-105,105,AAM61953,,True,unknown,,1,S124N,,286,ok
+TEM-106,106,AAM52207,2be,False,esbl,ESBL,2,E104K;M182T,,286,ok
+TEM-107,107,AAM52215,2be,False,esbl,ESBL,4,E104K;R164H;M182T;G238S,,286,ok
+TEM-108,108,AAM28884,,True,unknown,,3,V80E;G196S;N276S,signal:S2D;signal:I3P,286,ok
+TEM-109,109,AAT46413,2ber,False,esbl_irt,ESBL,3,M69L;E104K;R164H,,286,ok
+TEM-110,110,AAL68923,2b,True,narrow_spectrum,broad spectrum,1,T265M,signal:L19F,286,ok
+TEM-111,111,AAL77062,,True,unknown,,3,E104K;G238D;T265M,,286,ok
+TEM-112,112,AAS89982,2be,False,esbl,ESBL,2,H153R;G238S,,286,ok
+TEM-113,113,AAS89983,2be,False,esbl,ESBL,4,Q39K;E104K;M182T;G238S,,286,ok
+TEM-114,114,AAS89984,2be,False,esbl,ESBL,4,Q39K;R164S;A237T;E240K,,286,ok
+TEM-115,115,AAN04881,2be,False,esbl,ESBL,1,R164H,signal:L19F,286,ok
+TEM-116,116,BAM36530,2b,False,narrow_spectrum,ESBL,2,V84I;A184V,,286,ok
+TEM-117,117,PLC74546,,False,unknown,,0,,signal:L19F,286,ok
+TEM-118,118,—,,False,unknown,,0,,,0,no_sequence
+TEM-119,119,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-120,120,AAO85882,2be,False,esbl,ESBL,1,G238S,signal:L19F,286,ok
+TEM-121,121,AAQ01671,2ber,False,esbl_irt,ESBL,6,Q39K;E104K;R164S;A237T;E240K;R244S,,286,ok
+TEM-122,122,AAQ98890,2br,False,irt,broad spectrum,1,R275Q,,286,ok
+TEM-123,123,AAQ93490,2be,False,esbl,ESBL,0,,,285,length_285
+TEM-124,124,AAQ93491,2be,False,esbl,ESBL,0,,,285,length_285
+TEM-125,125,AAT46414,2ber,False,esbl_irt,ESBL,4,M69L;R164S;W165R;N276D,signal:F14L,286,ok
+TEM-126,126,AAT45742,2be,False,esbl,ESBL,2,D179E;M182T,,286,ok
+TEM-127,127,AAR89358,2b,False,narrow_spectrum,broad spectrum,1,H158N,,286,ok
+TEM-128,128,AAR89359,2b,False,narrow_spectrum,broad spectrum,1,D157E,,286,ok
+TEM-129,129,CAG34105,2be,False,esbl,ESBL,3,Q39K;E104K;R164S,,286,ok
+TEM-130,130,CAI29263,2be,False,esbl,ESBL,5,D35P;Q39K;E104K;R164S;A237T,,286,ok
+TEM-131,131,AAR10958,2be,False,esbl,ESBL,4,E104K;R164S;M182T;A237T,signal:L19F,286,ok
+TEM-132,132,BAD89187,2be,False,esbl,ESBL,3,R164H;I173V;E240K,,286,ok
+TEM-133,133,AAS19171,2be,False,esbl,ESBL,2,E104K;R164S,signal:L19F,286,ok
+TEM-134,134,AAS79107,2be,False,esbl,ESBL,4,Q39K;E104K;R164H;G238S,,286,ok
+TEM-135,135,ADB79815,2b,False,narrow_spectrum,broad spectrum,1,M182T,,286,ok
+TEM-136,136,AAV83795,2be,False,esbl,ESBL,4,R164S;A237T;E240K;S268G,,286,ok
+TEM-137,137,CAL08007,2be,False,esbl,ESBL,2,R164S;E240R,,286,ok
+TEM-138,138,AAW47922,2be,False,esbl,ESBL,3,E104K;N175I;G238S,,286,ok
+TEM-139,139,AAZ23494,2be,False,esbl,ESBL,4,Q39K;L49M;E104K;G238S,,286,ok
+TEM-140,140,Withdrawn,,False,unknown,,0,,,0,no_sequence
+TEM-141,141,AAX56615,2b,False,narrow_spectrum,broad spectrum,1,K34E,,286,ok
+TEM-142,142,ABD60314,,True,unknown,,3,E104K;G238N;T265M,,286,ok
+TEM-143,143,AAY85632,2be,False,esbl,ESBL,1,R164C,,286,ok
+TEM-144,144,CAJ17559,2be,False,esbl,ESBL,2,R164C;E240K,,286,ok
+TEM-145,145,AAZ14083,2br,False,irt,broad spectrum,2,L221M;R244H,,286,ok
+TEM-146,146,AAZ14084,,True,unknown,,2,T114P;R244H,,286,ok
+TEM-147,147,ABB84515,2be,False,esbl,ESBL,2,R164H;A224V,,286,ok
+TEM-148,148,CAJ32372,,True,unknown,,1,T188K,,286,ok
+TEM-149,149,ABC96711,2be,False,esbl,ESBL,4,E104K;R164S;M182T;E240V,,286,ok
+TEM-150,150,ACI32333,,True,unknown,,1,E28D,,286,ok
+TEM-151,151,ABI74448,2ber,False,esbl_irt,ESBL,4,M69V;R164H;N276D;A284G,,286,ok
+TEM-152,152,ABI74447,2ber,False,esbl_irt,ESBL,4,M69V;R164H;E240K;N276D,,286,ok
+TEM-153,153,AGA83484,2be,False,esbl,ESBL,3,E104K;M182T;G267V,,286,ok
+TEM-154,154,ACO07310,2ber,False,esbl_irt,ESBL,2,M69L;R164S,,286,ok
+TEM-155,155,ABG77582,2be,False,esbl,ESBL,3,Q39K;R164S;E240K,,286,ok
+TEM-156,156,AML08013,,True,unknown,,1,M155I,,286,ok
+TEM-157,157,ABI81768,2be,False,esbl,ESBL,3,V84I;N100S;A184V,,286,ok
+TEM-158,158,ABQ00181,2ber,False,esbl_irt,ESBL,3,M69L;R164S;N276D,,286,ok
+TEM-159,159,ABM54869,2br,False,irt,broad spectrum,2,M69I;M182T,signal:L19F,286,ok
+TEM-160,160,ABM54870,2br,False,irt,broad spectrum,2,Q39K;M69V,,286,ok
+TEM-161,161,Assigned,,True,unknown,,0,,,0,no_sequence
+TEM-162,162,ABO64442,,True,unknown,,7,E28K;D38N;E64K;V84I;N100S;L102V;A184V,,286,ok
+TEM-163,163,ACF32746,2br,True,irt,broad spectrum,2,R275Q;H289L,,286,ok
+TEM-164,164,ABX71157,2be,False,esbl,ESBL,2,L40V;I279T,,286,ok
+TEM-165,165,Assigned,,True,unknown,,0,,,0,no_sequence
+TEM-166,166,ACI25375,,True,unknown,,1,R120G,,286,ok
+TEM-167,167,ACJ04051,2be,False,esbl,ESBL,4,E104K;A224V;G238S;T265M,signal:L19F,286,ok
+TEM-168,168,ACR22829,2be,True,esbl,ESBL,1,T265M,,286,ok
+TEM-169,169,AJC64564,2be,False,esbl,ESBL,2,M69L;W165G,,286,ok
+TEM-170,170,Assigned,,True,unknown,,0,,,0,no_sequence
+TEM-171,171,BAV00618,,True,unknown,,1,V84I,,286,ok
+TEM-172,172,Assigned,,True,unknown,,0,,,0,no_sequence
+TEM-173,173,Assigned,,True,unknown,,0,,,0,no_sequence
+TEM-174,174,Assigned,,True,unknown,,0,,,0,no_sequence
+TEM-175,175,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-176,176,KOP91900,,True,unknown,,1,A224V,,286,ok
+TEM-177,177,CBJ06718,2be,False,esbl,ESBL,6,Q39K;E104K;R164S;M182T;A237T;E240K,signal:Q4K,286,ok
+TEM-178,178,CAA65888,2ber,False,esbl_irt,ESBL,0,,,285,length_285
+TEM-179,179,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-180,180,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-181,181,AKQ12673,,False,unknown,,1,A184V,,286,ok
+TEM-182,182,ADP20705,2br,False,irt,broad spectrum,3,M69I;W165L;R275L,,286,ok
+TEM-183,183,ADR71220,2b,False,narrow_spectrum,broad spectrum,1,F230L,,286,ok
+TEM-184,184,CCA61905,2be,False,esbl,ESBL,4,E104K;I127V;R164S;M182T,signal:Q4K,286,ok
+TEM-185,185,AEG64812,2br,False,irt,broad spectrum,2,M69L;W165R,,286,ok
+TEM-186,186,AET99222,2b,False,narrow_spectrum,broad spectrum,1,D176N,,286,ok
+TEM-187,187,ADM61585,2be,False,esbl,ESBL,0,,,285,length_285
+TEM-188,188,AEL17198,2be,False,esbl,ESBL,2,G238S;E240K,signal:L19F,286,ok
+TEM-189,189,AEL79515,,True,unknown,,2,M69L;E240K,,286,ok
+TEM-190,190,AEL88240,,False,unknown,,3,M69L;W165G;N276D,,286,ok
+TEM-191,191,APY23677,,True,unknown,,1,E240K,,286,ok
+TEM-192,192,—,,False,unknown,,0,,,0,no_sequence
+TEM-193,193,AFC75523,,False,unknown,,10,N136H;L138F;R164C;E166G;E168K;N170T;N175H;M186V;T188N;L220I,,286,ok
+TEM-194,194,AFC75524,,False,unknown,,11,Q99R;L137I;G156R;N175H;A185P;M186V;K192T;G196V;Q205P;Q206R;L220I,,286,ok
+TEM-195,195,AFC75525,,False,unknown,,4,Q99R;R164C;N175H;M186V,,286,ok
+TEM-196,196,AFE48832,,False,unknown,,1,L57F,,286,ok
+TEM-197,197,AEK48085,2be,False,esbl,ESBL,3,E104K;A184V;G238S,,286,ok
+TEM-198,198,BAL68178,,True,unknown,,1,T271I,,286,ok
+TEM-199,199,—,,False,unknown,,0,,,0,no_sequence
+TEM-200,200,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-201,201,AFS44742,,True,unknown,,2,L30V;S268G,,286,ok
+TEM-202,202,Assigned,2be,False,esbl,ESBL,0,,,0,no_sequence
+TEM-203,203,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-204,204,ALJ78859,2be,False,esbl,ESBL,4,E104K;R164H;M182T;G238S,signal:Q4K,286,ok
+TEM-205,205,AGZ20205,,False,unknown,,5,V84I;E104K;R164S;M182T;A184V,,286,ok
+TEM-206,206,AGK82336,2b,False,narrow_spectrum,broad spectrum,0,,signal:A9T,286,ok
+TEM-207,207,AAG45415,2be,False,esbl,ESBL,1,E240G,,286,ok
+TEM-208,208,AGL39384,,False,unknown,,1,L102F,,286,ok
+TEM-209,209,AGW25367,,False,unknown,,1,G41D,,286,ok
+TEM-210,210,AIF78090,,False,unknown,,2,L49M;M69L,,286,ok
+TEM-211,211,AHA80960,2be,False,esbl,ESBL,5,E104K;S130T;M182T;G238S;R275L,signal:Q4K,286,ok
+TEM-212,212,AHA49909,,False,unknown,,1,Y105N,,286,ok
+TEM-213,213,OCN67279,,False,unknown,,1,Y105F,,286,ok
+TEM-214,214,AJO16044,,False,unknown,,0,,signal:I11F,286,ok
+TEM-215,215,AJO16045,,False,unknown,,1,H153R,,286,ok
+TEM-216,216,AHJ78622,,False,unknown,,1,R43P,signal:A9S,286,ok
+TEM-217,217,CDN33426,,False,unknown,,1,I263M,,286,ok
+TEM-218,218,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-219,219,AIS39742,,False,unknown,,1,V262F,,286,ok
+TEM-220,220,AIW68620,,False,unknown,,2,M182T;A185T,,286,ok
+TEM-221,221,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-222,222,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-223,223,Assigned,,False,unknown,,0,,,0,no_sequence
+TEM-224,224,AMD11804,,False,unknown,,4,E104K;S130T;R164S;M182T,signal:Q4K,286,ok
+TEM-225,225,APT67991,,False,unknown,,4,E104K;M182T;G238S;A270V,,286,ok
+TEM-226,226,AQT03459,,False,unknown,,3,E104K;A224V;G238S,,286,ok
+TEM-227,227,AQX83499,,False,unknown,,5,Q39K;E104K;D115N;G238S;A284T,,286,ok
+TEM-228,228,ARF19528,,False,unknown,,1,A185T,,286,ok
+TEM-229,229,AUS83547,,False,unknown,,3,V84I;A184V;I260V,,286,ok
+TEM-230,230,AUT06962,,False,unknown,,2,S235T;T265M,,286,ok
+TEM-231,231,AUT06963,,False,unknown,,1,M182I,,286,ok
+TEM-232,232,AVP73880,,False,unknown,,2,R65S;R164S,,286,ok
+TEM-233,233,AWH90786,,False,unknown,,4,Q90H;Y105S;S106P;R275A,,286,ok
+TEM-234,234,AWI33307,,False,unknown,,1,A270S,,286,ok
+TEM-235,235,ACT97652,,False,unknown,,1,A232D,,286,ok
+TEM-236,236,AXL10707,,False,unknown,ESBL,2,R164C;M182T,,286,ok
+TEM-237,237,ADN79098,,False,unknown,,1,S268G,,286,ok
+TEM-238,238,AYR04769,,False,unknown,,3,M69I;W165R;M182T,,286,ok
+TEM-239,239,MBG9969038,,False,unknown,,0,,,287,length_287
+TEM-240,240,QBG79064,,False,unknown,,2,M182T;R241H,,286,ok
+TEM-241,241,QDC28520,,False,unknown,,3,Q39K;H153R;R164H,,286,ok
+TEM-242,242,QDY98370,,False,unknown,,3,E104K;R164S;M182T,,286,ok
+TEM-243,243,QPG87090,,False,unknown,,0,,signal:L10R;signal:I11R,286,ok
+TEM-244,244,QWY17601,,False,unknown,,1,E28A,,286,ok
+TEM-245,245,ULU82600,,False,unknown,,1,P167S,,286,ok
+TEM-246,246,ULU82601,,False,unknown,,1,G87W,signal:P20H,286,ok
+TEM-247,247,UTS94241,,False,unknown,,1,L138F,,286,ok
+TEM-248,248,UUT29265,,False,unknown,,1,L30V,,286,ok
+TEM-249,249,UUT29266,,False,unknown,,1,H289D,,286,ok
+TEM-250,250,WEG44935,,False,unknown,,3,R164H;E240K;T265M,signal:L19F,286,ok
+TEM-251,251,MBY8666561,,False,unknown,,3,M69I;W165L;M182T,,286,ok
+TEM-252,252,XCA96001,,False,unknown,,3,R164S;E240K;S268G,,286,ok
+TEM-253,253,XDB68957,,False,unknown,,1,I279T,signal:F14S,286,ok
+TEM-254,254,XDB68958,,False,unknown,,2,M69L;W165G,signal:F14S,286,ok
+TEM-255,255,XGD00489,,False,unknown,,1,L201I,,286,ok
+TEM-256,256,XGD00490,,False,unknown,,1,A217T,,286,ok
+TEM-257,257,XGD00491,,False,unknown,,1,M182V,,286,ok
+TEM-258,258,XHJ89682,,False,unknown,,2,Q39K;M69L,,286,ok
+TEM-259,259,XOU30649,,False,unknown,,1,A86T,,286,ok
+TEM-260,260,XOU30652,,False,unknown,,1,L49M,,286,ok
+TEM-261,261,XOU30653,,False,unknown,,3,M69V;E104K;M182T,,286,ok
+TEM-262,262,XOU30654,,False,unknown,,5,E104K;R164S;M182T;A237T;E240K,signal:Q4K,286,ok
+TEM-263,263,HGW1440919,,False,unknown,IR broad spectrum,1,W165L,,286,ok
+TEM-264,264,MFL1401494,,False,unknown,,1,P252L,,286,ok
+TEM-265,265,XZC91439,,False,unknown,,2,A284S;L286P,,286,ok
+TEM-266,266,XZC91440,,False,unknown,,3,A284S;L286P;I287N,,286,ok
+TEM-267,267,XZC91441,,False,unknown,,1,F230C,,286,ok
+TEM-268,268,XZC91442,,False,unknown,,2,G251R;G267A,,286,ok
+TEM-269,269,XZC91443,,False,unknown,,2,F230V;A280G,,286,ok
+TEM-270,270,XZC91444,,False,unknown,,1,G267A,,286,ok
+TEM-271,271,XZC91447,,False,unknown,,3,P219T;R222G;F230V,,286,ok
+TEM-272,272,XZC91448,,False,unknown,,1,F230V,,286,ok
+TEM-273,273,YFI46922,,False,unknown,,3,E104K;H153R;G238S,,286,ok
+TEM-274,274,YFI46937,,False,unknown,,1,N276S,signal:S2D;signal:I3P,286,ok
+TEM-275,275,YFI46939,,False,unknown,,0,,signal:S2D;signal:I3P,286,ok
+TEM-276,276,YFI52579,,False,unknown,,2,E104K;G238R,,286,ok
+TEM-277,277,YFI52582,,False,unknown,,3,Q39K;G238S;T265M,,286,ok
+TEM-278,278,YFI52586,,False,unknown,,2,R164S;G238S,,286,ok
+TEM-279,279,YFI52587,,False,unknown,,2,R164S;G238S,signal:F6S,286,ok
+TEM-280,280,YFI52588,,False,unknown,,3,E104K;R164S;G238S,signal:F6S,286,ok
+TEM-281,281,YFI52591,,False,unknown,,2,G196S;N276S,signal:S2D;signal:I3P,286,ok
+TEM-282,282,YFI52593,,False,unknown,,3,Q39K;M69I;T265M,,286,ok

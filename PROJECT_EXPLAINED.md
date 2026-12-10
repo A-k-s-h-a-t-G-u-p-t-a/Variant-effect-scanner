@@ -399,6 +399,31 @@ Output files: `results/entropy_sites_per_protein.csv`, `results/entropy_sites_re
 - The **substitution grammar** view ranked *both* true relative pairs in the top 5%, while the embedding view ranked one of them only 213th. Proteins from the same family appear to share how they tolerate mutations, not only what they look like. With only two pairs, this is an observation, not a proven finding.
 - A proper test would use a protein set designed for it, for example pairs from the same structural superfamily with under 20% sequence identity.
 
+### 5.9 Case study: where the scanner fails (antimicrobial resistance)
+
+**Full write-up: [docs/AMR_FINDINGS.md](docs/AMR_FINDINGS.md). Code in `scripts/amr/`, results in `results/amr/`.**
+
+Our scanner asks one question of every mutation: *does this break the protein?* Antibiotic-resistance mutations do not break the enzyme — they extend what it can do — so we predicted the scanner would miss them, and tested that on TEM beta-lactamase, the enzyme behind much of the penicillin-resistance story. Hypotheses were written down before the numbers were computed.
+
+This reuses the TEM-1 scan already cached during Gate 4 (the ProteinGym protein `BLAT_ECOLX`), so it needed no new model runs.
+
+| Test (58 catalogued resistance substitutions) | **Model** | **Measured assay** |
+|---|---|---|
+| Loss of function vs neutral (the scanner working normally) | **0.878** [0.869, 0.887] | — |
+| Resistance vs neutral | **0.517** [0.437, 0.601] | **0.673** [0.585, 0.762] |
+
+**The control that makes this stand up.** An area under the curve near 0.5 could mean the model is blind, or that the task is impossible for anyone. So every comparison was re-run with the **measured laboratory fitness in place of the model score** — same labels, same bootstrap, same code. The assay reaches 0.673 where the model manages 0.517: a paired gap of **+0.155 (p = 0.001)**. The model is missing signal that exists in the same substitutions. The gap holds at +0.149 and +0.158 when the set is split by strength of evidence, so it is robust to label noise, and a same-amino-acid control gives 0.544.
+
+**The mechanism**, which is what makes this more than a complaint: the model's mean entropy is **0.056 nats at the eight catalytic residues** (near-total certainty) against **1.24 across the protein**. Resistance positions average 1.37 — statistically indistinguishable from any ordinary position (p = 0.46). So the model's constraint landscape has essentially one axis, the catalytic core versus everything else, and gain of function happens entirely inside the undifferentiated "everything else".
+
+**The positive finding inside the negative one.** The model ranks the known compensatory suppressor **M182T first out of all 5,434 possible substitutions** in this protein, with no stability data and no labels, while rating the resistance changes it compensates for as unremarkable. The eighteen other substitutions in the protein's top twenty have no catalogued role. This is consistent with evolutionary constraint encoding folding and stability but not the acquisition of new substrate specificity.
+
+**Two numbers were retired** after controls showed them invalid: a 0.412 comparison that was circular by construction (the assay scores 0.501 on it), and a variant-level 0.456 confounded by additive cancellation. Both are documented in the findings write-up rather than deleted, because how they were caught is part of the method.
+
+This also carries a methodological lesson worth presenting: the field numbers these residues by a structural convention whose offset *changes partway along the protein*. We derived the mapping from the crystal structure rather than trusting any source, and the check justified itself — only **5%** of the assay's mutants would have matched under the wrong convention, silently.
+
+**In the application:** a third view, *"Case study: where the scanner fails"*, with six tabs — the blind spot (interactive ROC with the model-versus-assay gap, plus an expandable note on the two retired numbers), score by class, the mechanism (hoverable entropy landscape), the stability finding, the catalogued variants, and a live Ambler numbering converter that refuses the two skipped numbers.
+
 ---
 
 ## 6. Results summary
@@ -411,6 +436,7 @@ Output files: `results/entropy_sites_per_protein.csv`, `results/entropy_sites_re
 | Gate 4: ProteinGym | Mean Spearman 0.455 against published 0.454 for the same model |
 | Phase 3: functional sites | Area under the curve 0.844, holding at 0.843 after controlling for amino acid type |
 | Similarity graph | Working demonstration with 35 AlphaFold structures; no evidence of remote-homology detection in this set; substitution grammar recovered both related pairs (ranks 13 and 28 of 595) |
+| Resistance case study | Model 0.517 vs measured assay 0.673 on the same 58 substitutions, paired gap +0.155 (p = 0.001); mechanism: catalytic core 0.056 nats against 1.24 protein-wide; ranks the known suppressor M182T first of 5,434 |
 
 ---
 
@@ -455,6 +481,7 @@ major project/
 ├── results/                  # saved scans (logprobs/), tables, figures, thumbnails/, graph.json
 ├── app.py                    # interactive web application (Streamlit)
 ├── graph_page.py             # the application's similarity graph view
+├── amr_page.py               # the application's resistance case study view
 ├── requirements.txt
 └── PROJECT_EXPLAINED.md      # this document
 ```

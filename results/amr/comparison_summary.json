@@ -1,0 +1,822 @@
+{
+  "n_common_subset": 4636,
+  "predictors": [
+    "Measured assay",
+    "ESMC-300M log-ratio",
+    "ESMC-300M entropy",
+    "Semantic change (L1)",
+    "Pfam conservation",
+    "Pfam entropy",
+    "ESM-2 650M log-ratio",
+    "BLOSUM62",
+    "Charge change",
+    "Hydropathy change",
+    "Volume change",
+    "Position in sequence (noise check)",
+    "CSCS (semantic + grammar)"
+  ],
+  "table": [
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Measured assay",
+      "n_pos": 2435,
+      "auc": 1.0,
+      "lo": 0.9999999999999999,
+      "hi": 1.0
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "ESMC-300M log-ratio",
+      "n_pos": 2435,
+      "auc": 0.8876781489259553,
+      "lo": 0.8784219565347579,
+      "hi": 0.8971911873820673
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "ESMC-300M entropy",
+      "n_pos": 2435,
+      "auc": 0.8166318345190476,
+      "lo": 0.8046834123189075,
+      "hi": 0.8286282748393474
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Semantic change (L1)",
+      "n_pos": 2435,
+      "auc": 0.6794067403504462,
+      "lo": 0.663834217586056,
+      "hi": 0.6952987765948269
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Pfam conservation",
+      "n_pos": 2435,
+      "auc": 0.7752060746994776,
+      "lo": 0.7615592198952296,
+      "hi": 0.78809306933306
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Pfam entropy",
+      "n_pos": 2435,
+      "auc": 0.733205203811202,
+      "lo": 0.7184514175279968,
+      "hi": 0.747573748910121
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "ESM-2 650M log-ratio",
+      "n_pos": 2435,
+      "auc": 0.900950973456178,
+      "lo": 0.8916700094701488,
+      "hi": 0.9096588310405694
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "BLOSUM62",
+      "n_pos": 2435,
+      "auc": 0.6851384641306697,
+      "lo": 0.6693688952812675,
+      "hi": 0.7000394031268746
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Charge change",
+      "n_pos": 2435,
+      "auc": 0.4910904475330415,
+      "lo": 0.47577100764209534,
+      "hi": 0.5065392595013607
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Hydropathy change",
+      "n_pos": 2435,
+      "auc": 0.6047753707111544,
+      "lo": 0.588531114462937,
+      "hi": 0.6212127347617388
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Volume change",
+      "n_pos": 2435,
+      "auc": 0.5932082894759546,
+      "lo": 0.5776975713585348,
+      "hi": 0.6099803745631602
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Position in sequence (noise check)",
+      "n_pos": 2435,
+      "auc": 0.48075336910945066,
+      "lo": 0.4641333697387639,
+      "hi": 0.49710940965346145
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "CSCS (semantic + grammar)",
+      "n_pos": 2435,
+      "auc": 0.31048202346526244,
+      "lo": 0.2953400778115328,
+      "hi": 0.3254309780440743
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Measured assay",
+      "n_pos": 53,
+      "auc": 0.6674749811134221,
+      "lo": 0.5720014642927093,
+      "hi": 0.7608199106501646
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "ESMC-300M log-ratio",
+      "n_pos": 53,
+      "auc": 0.527788918008935,
+      "lo": 0.43991386787789477,
+      "hi": 0.6123613818446357
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "ESMC-300M entropy",
+      "n_pos": 53,
+      "auc": 0.6469189229520887,
+      "lo": 0.573396506216249,
+      "hi": 0.717443153732081
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Semantic change (L1)",
+      "n_pos": 53,
+      "auc": 0.4051427452223953,
+      "lo": 0.3129123569516597,
+      "hi": 0.4988856919016219
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Pfam conservation",
+      "n_pos": 53,
+      "auc": 0.5466661692423918,
+      "lo": 0.4601693729656124,
+      "hi": 0.6296626530745484
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Pfam entropy",
+      "n_pos": 53,
+      "auc": 0.5630811703149627,
+      "lo": 0.4758588729609491,
+      "hi": 0.6489053945662616
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "ESM-2 650M log-ratio",
+      "n_pos": 53,
+      "auc": 0.581286898777269,
+      "lo": 0.4888116844962181,
+      "hi": 0.6666414068402056
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "BLOSUM62",
+      "n_pos": 53,
+      "auc": 0.38174670534140404,
+      "lo": 0.306656819220474,
+      "hi": 0.46002632462529963
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Charge change",
+      "n_pos": 53,
+      "auc": 0.4951407866143128,
+      "lo": 0.4241162946865761,
+      "hi": 0.5680555685093126
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Hydropathy change",
+      "n_pos": 53,
+      "auc": 0.43417211501692793,
+      "lo": 0.3558588030106604,
+      "hi": 0.5104603661664444
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Volume change",
+      "n_pos": 53,
+      "auc": 0.4510487879946651,
+      "lo": 0.38315771924752146,
+      "hi": 0.5213776243016629
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Position in sequence (noise check)",
+      "n_pos": 53,
+      "auc": 0.5926748057713651,
+      "lo": 0.5116854288885365,
+      "hi": 0.6731519133735623
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "CSCS (semantic + grammar)",
+      "n_pos": 53,
+      "auc": 0.3834255122692806,
+      "lo": 0.30640313284026155,
+      "hi": 0.4633515281806397
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Measured assay",
+      "n_pos": 18,
+      "auc": 0.7605316636458505,
+      "lo": 0.611877986488713,
+      "hi": 0.8910062064041301
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "ESMC-300M log-ratio",
+      "n_pos": 18,
+      "auc": 0.6058933377272477,
+      "lo": 0.4581356071840501,
+      "hi": 0.739444993683748
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "ESMC-300M entropy",
+      "n_pos": 18,
+      "auc": 0.741335749986269,
+      "lo": 0.6408908661503816,
+      "hi": 0.83806125391333
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Semantic change (L1)",
+      "n_pos": 18,
+      "auc": 0.5573131213269622,
+      "lo": 0.3950396825396826,
+      "hi": 0.7133005162849453
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Pfam conservation",
+      "n_pos": 18,
+      "auc": 0.6108639534245071,
+      "lo": 0.47733769978579665,
+      "hi": 0.732850689295326
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Pfam entropy",
+      "n_pos": 18,
+      "auc": 0.5916131158345691,
+      "lo": 0.45893372054704235,
+      "hi": 0.7171438183116383
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "ESM-2 650M log-ratio",
+      "n_pos": 18,
+      "auc": 0.7038776294831658,
+      "lo": 0.5496217114296699,
+      "hi": 0.8367434228593398
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "BLOSUM62",
+      "n_pos": 18,
+      "auc": 0.4437029713846322,
+      "lo": 0.31702744823419565,
+      "hi": 0.5870935629153622
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Charge change",
+      "n_pos": 18,
+      "auc": 0.6163838084253309,
+      "lo": 0.49528169110781567,
+      "hi": 0.7284179848409951
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Hydropathy change",
+      "n_pos": 18,
+      "auc": 0.5048470368539573,
+      "lo": 0.367390289449113,
+      "hi": 0.6545346570000549
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Volume change",
+      "n_pos": 18,
+      "auc": 0.4920909540286702,
+      "lo": 0.3424905256220135,
+      "hi": 0.6357242406766626
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Position in sequence (noise check)",
+      "n_pos": 18,
+      "auc": 0.6088592299664963,
+      "lo": 0.4762278931180316,
+      "hi": 0.7323072856593617
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "CSCS (semantic + grammar)",
+      "n_pos": 18,
+      "auc": 0.4850057670126875,
+      "lo": 0.3592268770253199,
+      "hi": 0.6221020761245674
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Measured assay",
+      "n_pos": 35,
+      "auc": 0.6196172586681732,
+      "lo": 0.4977868794576654,
+      "hi": 0.735001765412047
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "ESMC-300M log-ratio",
+      "n_pos": 35,
+      "auc": 0.4876209307252312,
+      "lo": 0.37769260645434644,
+      "hi": 0.5972865616834968
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "ESMC-300M entropy",
+      "n_pos": 35,
+      "auc": 0.5983616976202246,
+      "lo": 0.5046781653838006,
+      "hi": 0.6932810182896687
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Semantic change (L1)",
+      "n_pos": 35,
+      "auc": 0.32688369465433237,
+      "lo": 0.2266813784337264,
+      "hi": 0.44026657721912293
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Pfam conservation",
+      "n_pos": 35,
+      "auc": 0.5136501659487324,
+      "lo": 0.4013318268483864,
+      "hi": 0.6212107195819503
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Pfam entropy",
+      "n_pos": 35,
+      "auc": 0.548407598333451,
+      "lo": 0.4346146105501024,
+      "hi": 0.6591711390438524
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "ESM-2 650M log-ratio",
+      "n_pos": 35,
+      "auc": 0.518240237271379,
+      "lo": 0.4085781371372078,
+      "hi": 0.6315479132829602
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "BLOSUM62",
+      "n_pos": 35,
+      "auc": 0.3498834828048866,
+      "lo": 0.2606992797118848,
+      "hi": 0.44356789774733424
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Charge change",
+      "n_pos": 35,
+      "auc": 0.4327872325400749,
+      "lo": 0.3544804392345174,
+      "hi": 0.5209662100134173
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Hydropathy change",
+      "n_pos": 35,
+      "auc": 0.3978250123578844,
+      "lo": 0.3071356189534637,
+      "hi": 0.49633694654332317
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Volume change",
+      "n_pos": 35,
+      "auc": 0.42994138832003387,
+      "lo": 0.35453022385424754,
+      "hi": 0.5049039615846338
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Position in sequence (noise check)",
+      "n_pos": 35,
+      "auc": 0.5843513876138691,
+      "lo": 0.48074147305981213,
+      "hi": 0.680957559494386
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "CSCS (semantic + grammar)",
+      "n_pos": 35,
+      "auc": 0.33118423840124284,
+      "lo": 0.23961496363251178,
+      "hi": 0.4351813078172444
+    }
+  ],
+  "gaps": [
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "ESMC-300M log-ratio",
+      "gap": 0.11232185107404469,
+      "lo": 0.10280881261793276,
+      "hi": 0.12157804346524217,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "ESMC-300M entropy",
+      "gap": 0.18336816548095236,
+      "lo": 0.17137172516065252,
+      "hi": 0.1953165876810925,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Semantic change (L1)",
+      "gap": 0.32059325964955376,
+      "lo": 0.304701223405173,
+      "hi": 0.33616578241394407,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Pfam conservation",
+      "gap": 0.22479392530052245,
+      "lo": 0.21190693066693994,
+      "hi": 0.2384407801047705,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Pfam entropy",
+      "gap": 0.266794796188798,
+      "lo": 0.25242625108987904,
+      "hi": 0.28154858247200315,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "ESM-2 650M log-ratio",
+      "gap": 0.09904902654382197,
+      "lo": 0.0903411689594306,
+      "hi": 0.10832999052985118,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "BLOSUM62",
+      "gap": 0.3148615358693303,
+      "lo": 0.2999605968731254,
+      "hi": 0.3306311047187324,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Charge change",
+      "gap": 0.5089095524669585,
+      "lo": 0.49346074049863936,
+      "hi": 0.5242289923579047,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Hydropathy change",
+      "gap": 0.3952246292888456,
+      "lo": 0.3787872652382612,
+      "hi": 0.4114688855370629,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Volume change",
+      "gap": 0.4067917105240454,
+      "lo": 0.3900196254368398,
+      "hi": 0.4223024286414651,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "Position in sequence (noise check)",
+      "gap": 0.5192466308905493,
+      "lo": 0.5028905903465385,
+      "hi": 0.5358666302612362,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Loss of function vs neutral",
+      "predictor": "CSCS (semantic + grammar)",
+      "gap": 0.6895179765347376,
+      "lo": 0.6745690219559257,
+      "hi": 0.7046599221884672,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "ESMC-300M log-ratio",
+      "gap": 0.13968606310448706,
+      "lo": 0.05187443456850016,
+      "hi": 0.230517678769621,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "ESMC-300M entropy",
+      "gap": 0.020556058161333324,
+      "lo": -0.08748449435267992,
+      "hi": 0.12926440276443538,
+      "p": 0.724
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Semantic change (L1)",
+      "gap": 0.2623322358910268,
+      "lo": 0.1427377610311605,
+      "hi": 0.3849669834637517,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Pfam conservation",
+      "gap": 0.12080881187103032,
+      "lo": 0.018529598298808955,
+      "hi": 0.21594027178018813,
+      "p": 0.014
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Pfam entropy",
+      "gap": 0.10439381079845933,
+      "lo": -0.0107293250263479,
+      "hi": 0.22171956462940334,
+      "p": 0.081
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "ESM-2 650M log-ratio",
+      "gap": 0.08618808233615305,
+      "lo": 0.007771477070295436,
+      "hi": 0.17435808951771606,
+      "p": 0.03
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "BLOSUM62",
+      "gap": 0.28572827577201804,
+      "lo": 0.1761050979770376,
+      "hi": 0.39036679599697804,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Charge change",
+      "gap": 0.17233419449910925,
+      "lo": 0.0496911694755593,
+      "hi": 0.2882030004010482,
+      "p": 0.008
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Hydropathy change",
+      "gap": 0.23330286609649414,
+      "lo": 0.1221258592227124,
+      "hi": 0.33976219233531385,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Volume change",
+      "gap": 0.216426193118757,
+      "lo": 0.10072410207146122,
+      "hi": 0.3211769835570186,
+      "p": 0.0005
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "Position in sequence (noise check)",
+      "gap": 0.07480017534205696,
+      "lo": -0.05198029267200779,
+      "hi": 0.20316023745791317,
+      "p": 0.265
+    },
+    {
+      "comparison": "Resistance vs neutral",
+      "predictor": "CSCS (semantic + grammar)",
+      "gap": 0.28404946884414145,
+      "lo": 0.15171588058086716,
+      "hi": 0.41290944235629884,
+      "p": 0.0005
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "ESMC-300M log-ratio",
+      "gap": 0.15463832591860271,
+      "lo": 0.011468803207557646,
+      "hi": 0.2877890371835007,
+      "p": 0.042
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "ESMC-300M entropy",
+      "gap": 0.0191959136595814,
+      "lo": -0.1477522381501621,
+      "hi": 0.17953705992200789,
+      "p": 0.828
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Semantic change (L1)",
+      "gap": 0.20321854231888825,
+      "lo": 0.03655462184873943,
+      "hi": 0.3725304827813477,
+      "p": 0.023
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Pfam conservation",
+      "gap": 0.1496677102213434,
+      "lo": -0.01777338386334931,
+      "hi": 0.2893193551930577,
+      "p": 0.078
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Pfam entropy",
+      "gap": 0.16891854781128135,
+      "lo": -0.010912698412698443,
+      "hi": 0.3383760366891853,
+      "p": 0.065
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "ESM-2 650M log-ratio",
+      "gap": 0.05665403416268466,
+      "lo": -0.08212500686549123,
+      "hi": 0.17565840061514798,
+      "p": 0.373
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "BLOSUM62",
+      "gap": 0.31682869226121824,
+      "lo": 0.10206788597792059,
+      "hi": 0.5077229911572471,
+      "p": 0.003
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Charge change",
+      "gap": 0.14414785522051954,
+      "lo": -0.04338784533421214,
+      "hi": 0.3426350442137633,
+      "p": 0.139
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Hydropathy change",
+      "gap": 0.2556846267918932,
+      "lo": 0.051049390344373044,
+      "hi": 0.44569602350744214,
+      "p": 0.013
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Volume change",
+      "gap": 0.26844070961718025,
+      "lo": 0.0692971796561763,
+      "hi": 0.4522968501125941,
+      "p": 0.006
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "Position in sequence (noise check)",
+      "gap": 0.15167243367935412,
+      "lo": -0.07653752677541611,
+      "hi": 0.37005375679683644,
+      "p": 0.173
+    },
+    {
+      "comparison": "standalone-evidenced",
+      "predictor": "CSCS (semantic + grammar)",
+      "gap": 0.27552589663316296,
+      "lo": 0.08304223650244405,
+      "hi": 0.46727872521557623,
+      "p": 0.007
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "ESMC-300M log-ratio",
+      "gap": 0.13199632794294197,
+      "lo": 0.007389661747051804,
+      "hi": 0.24985594237695072,
+      "p": 0.036
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "ESMC-300M entropy",
+      "gap": 0.021255561047948568,
+      "lo": -0.1137659769790268,
+      "hi": 0.15863268836946526,
+      "p": 0.751
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Semantic change (L1)",
+      "gap": 0.2927335640138408,
+      "lo": 0.12475884471435629,
+      "hi": 0.4384351387613868,
+      "p": 0.001
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Pfam conservation",
+      "gap": 0.10596709271944083,
+      "lo": -0.02254360567756516,
+      "hi": 0.22765376738930856,
+      "p": 0.112
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Pfam entropy",
+      "gap": 0.0712096603347222,
+      "lo": -0.08097185933196803,
+      "hi": 0.22700921545088615,
+      "p": 0.355
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "ESM-2 650M log-ratio",
+      "gap": 0.10137702139679416,
+      "lo": -0.015508085587176007,
+      "hi": 0.21881752701080415,
+      "p": 0.093
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "BLOSUM62",
+      "gap": 0.26973377586328656,
+      "lo": 0.1479733069698467,
+      "hi": 0.3926339947743803,
+      "p": 0.0005
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Charge change",
+      "gap": 0.1868300261280983,
+      "lo": 0.021182472989195643,
+      "hi": 0.33555469246522135,
+      "p": 0.032
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Hydropathy change",
+      "gap": 0.22179224631028877,
+      "lo": 0.08736459289598196,
+      "hi": 0.3550591413035802,
+      "p": 0.002
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Volume change",
+      "gap": 0.18967587034813932,
+      "lo": 0.049570298707718306,
+      "hi": 0.3249002542193347,
+      "p": 0.008
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "Position in sequence (noise check)",
+      "gap": 0.03526587105430412,
+      "lo": -0.11270514087988147,
+      "hi": 0.19097697902690486,
+      "p": 0.646
+    },
+    {
+      "comparison": "co-occurring only",
+      "predictor": "CSCS (semantic + grammar)",
+      "gap": 0.28843302026693035,
+      "lo": 0.10818109596779883,
+      "hi": 0.4589944212979309,
+      "p": 0.005
+    }
+  ]
+}

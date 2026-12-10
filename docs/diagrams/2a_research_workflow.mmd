@@ -1,0 +1,29 @@
+flowchart TD
+    S([Start]) --> ENV["Set up environment<br/>Python, PyTorch for processor, Transformers"]
+    ENV --> LOAD["Load ESM Cambrian 300M<br/>32-bit, frozen, 4 threads"]
+    LOAD --> G1{"Gate 1<br/>Is residue p at token index<br/>p − 1 + offset for every p?"}
+    G1 -- No --> FIX1["Find offset empirically<br/>from tokenizer output"] --> G1
+    G1 -- "Yes (offset = 1)" --> SC["Masked-marginal scorer<br/>score = log P(mutant) − log P(wild type)"]
+    SC --> G2{"Gate 2<br/>Known damaging haemoglobin<br/>mutations more negative<br/>than conservative swaps?"}
+    G2 -- No --> FIX2["Check subtraction order<br/>(mutant minus wild type)"] --> SC
+    G2 -- "Yes (H93Y −11.94, K9R −0.27)" --> SCAN["Full scan: every position × 20 amino acids"]
+    SCAN --> G3{"Gate 3<br/>Heatmap shows structure?<br/>(conserved columns, Proline row)"}
+    G3 -- "No (uniform noise)" --> G1
+    G3 -- Yes --> PGY["Scan 9 ProteinGym proteins<br/>look up 74,213 measured variants"]
+    PGY --> G4{"Gate 4<br/>Mean Spearman above 0.25<br/>and matching published values?"}
+    G4 -- No --> FIX4["Check indexing, sign,<br/>multi-mutant scoring"] --> PGY
+    G4 -- "Yes (0.455 vs 0.454)" --> P3["Phase 3: entropy vs<br/>experimental functional sites<br/>(25 enzymes)"]
+    P3 --> CTRL["Control: compare sites only with<br/>residues of the same amino acid"]
+    CTRL --> APPB["Build web application<br/>(5 tabs, live scanning)"]
+    APPB --> GRB["Build similarity graph<br/>(embeddings, structures, alignment z-score)"]
+    GRB --> REP["Report and presentation"]
+    REP --> E([End])
+
+    classDef gate fill:#fff4d6,stroke:#c98500,color:#0b0b0b
+    classDef fix fill:#fbe0df,stroke:#d03b3b,color:#0b0b0b
+    classDef step fill:#e3eefb,stroke:#2a78d6,color:#0b0b0b
+    classDef term fill:#ecebe8,stroke:#52514e,color:#0b0b0b
+    class G1,G2,G3,G4 gate
+    class FIX1,FIX2,FIX4 fix
+    class ENV,LOAD,SC,SCAN,PGY,P3,CTRL,APPB,GRB,REP step
+    class S,E term

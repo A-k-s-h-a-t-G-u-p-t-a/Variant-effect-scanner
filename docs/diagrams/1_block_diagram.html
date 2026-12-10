@@ -1,0 +1,126 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Block Diagram</title>
+<style>
+  :root {
+    --ink: #0b0b0b; --ink-2: #52514e; --arrow: #6b6a66;
+    --src: #e3eefb; --src-b: #2a78d6;
+    --core: #fde8df; --core-b: #eb6834;
+    --der: #fff4d6; --der-b: #c98500;
+    --ana: #dcf3ea; --ana-b: #1baf7a;
+    --out: #ecebe8; --out-b: #52514e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+  #diagram { width: 1700px; padding: 32px; background: #fff; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: var(--ink-2); font-size: 15px; margin: 0 0 26px; }
+  .pipe { display: grid; grid-template-columns: 200px 44px 290px 44px 250px 44px 300px 44px 230px; align-items: center; }
+  .stage { border: 2px solid; border-radius: 10px; padding: 12px; }
+  .stage h2 { font-size: 15px; margin: 0 0 10px; text-align: center; }
+  .blk { background: #fff; border: 1.5px solid; border-radius: 7px; padding: 9px 10px; font-size: 13.5px;
+         line-height: 1.35; text-align: center; }
+  .blk + .blk { margin-top: 9px; }
+  .blk b { display: block; font-size: 14.5px; margin-bottom: 2px; }
+  .down { text-align: center; color: var(--arrow); font-size: 18px; line-height: 1; margin: 3px 0; }
+  .arrow { text-align: center; color: var(--arrow); font-size: 30px; }
+  .src { background: var(--src); border-color: var(--src-b); } .src .blk, .blk.src { border-color: var(--src-b); }
+  .core { background: var(--core); border-color: var(--core-b); } .core .blk { border-color: var(--core-b); }
+  .der { background: var(--der); border-color: var(--der-b); } .der .blk { border-color: var(--der-b); }
+  .ana { background: var(--ana); border-color: var(--ana-b); } .ana .blk { border-color: var(--ana-b); }
+  .out { background: var(--out); border-color: var(--out-b); } .out .blk { border-color: var(--out-b); }
+  .blk.src { background: var(--src); }
+  .feed { display: grid; grid-template-columns: 200px 44px 290px 44px 250px 44px 300px 44px 230px; margin-top: 4px; }
+  .feed .up { text-align: center; color: var(--arrow); font-size: 26px; line-height: 1; }
+  .top { display: grid; grid-template-columns: 200px 44px 290px 44px 250px 44px 300px 44px 230px; margin-bottom: 4px; }
+  .legend { margin-top: 24px; display: flex; gap: 22px; font-size: 13px; color: var(--ink-2); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 14px; height: 14px; border-radius: 3px; border: 1.5px solid; display: inline-block; }
+</style>
+</head>
+<body>
+<div id="diagram">
+  <h1>Block diagram: Variant Effect Scanner</h1>
+  <p class="sub">A protein sequence passes through a frozen protein language model once per position; everything else is derived from the saved result.</p>
+
+  <div class="top">
+    <div></div><div></div>
+    <div class="blk src"><b>Hugging Face</b>ESM Cambrian 300M weights (downloaded once)</div>
+    <div></div><div></div><div></div><div></div><div></div><div></div>
+  </div>
+  <div class="top" style="margin-bottom:6px">
+    <div></div><div></div><div class="down" style="font-size:22px">↓</div>
+    <div></div><div></div><div></div><div></div><div></div><div></div>
+  </div>
+
+  <div class="pipe">
+    <div class="stage src">
+      <h2>Input</h2>
+      <div class="blk"><b>Protein sequence</b>One-letter amino acid codes</div>
+      <div class="blk">35 pre-scanned presets <br>or a pasted sequence</div>
+    </div>
+    <div class="arrow">➜</div>
+
+    <div class="stage core">
+      <h2>Core engine (frozen model, processor only)</h2>
+      <div class="blk"><b>Tokenizer</b>Adds start and end tokens; checks each residue's position</div>
+      <div class="down">↓</div>
+      <div class="blk"><b>Masking</b>Hide one position per copy; 8 copies per pass</div>
+      <div class="down">↓</div>
+      <div class="blk"><b>ESM Cambrian 300M</b>30 layers · 960 values per residue</div>
+      <div class="down">↓</div>
+      <div class="blk"><b>Log-probability matrix</b>Length × 20 amino acids, saved to disk</div>
+    </div>
+    <div class="arrow">➜</div>
+
+    <div class="stage der">
+      <h2>Derived quantities</h2>
+      <div class="blk"><b>Mutation scores</b>log P(mutant) − log P(wild type)</div>
+      <div class="blk"><b>Position entropy</b>Model confidence at each position</div>
+      <div class="blk"><b>Protein embedding</b>Average of residue vectors</div>
+      <div class="blk"><b>Substitution grammar</b>Average score per amino acid swap</div>
+    </div>
+    <div class="arrow">➜</div>
+
+    <div class="stage ana">
+      <h2>Analysis modules</h2>
+      <div class="blk"><b>Benchmark validation</b>Spearman against laboratory fitness <br>(0.455; published 0.454)</div>
+      <div class="blk"><b>Functional-site test</b>Area under the curve with controls <br>(0.844; 0.843 within amino acid)</div>
+      <div class="blk"><b>Similarity graph</b>Neighbours · layout · alignment z-score · 3D structures</div>
+    </div>
+    <div class="arrow">➜</div>
+
+    <div class="stage out">
+      <h2>Outputs</h2>
+      <div class="blk"><b>Web application</b>Heatmap · mutation lookup · rankings · position importance · validation · graph</div>
+      <div class="blk"><b>Figures and tables</b>For the report and slides</div>
+    </div>
+  </div>
+
+  <div class="feed">
+    <div></div><div></div><div></div><div></div><div></div><div></div>
+    <div class="up">↑</div><div></div><div></div>
+  </div>
+  <div class="feed">
+    <div></div><div></div><div></div><div></div><div></div><div></div>
+    <div class="stage src" style="padding:10px">
+      <h2 style="margin-bottom:8px">Reference data</h2>
+      <div class="blk"><b>ProteinGym v1.3</b>Laboratory measurements (9 experiments)</div>
+      <div class="blk"><b>UniProt</b>Experimental functional sites · protein families</div>
+      <div class="blk"><b>AlphaFold Database</b>Predicted 3D structures</div>
+    </div>
+    <div></div><div></div>
+  </div>
+
+  <div class="legend">
+    <span><i style="background:var(--src);border-color:var(--src-b)"></i>Inputs and external data</span>
+    <span><i style="background:var(--core);border-color:var(--core-b)"></i>Model computation</span>
+    <span><i style="background:var(--der);border-color:var(--der-b)"></i>Quantities computed from the scan</span>
+    <span><i style="background:var(--ana);border-color:var(--ana-b)"></i>Analyses</span>
+    <span><i style="background:var(--out);border-color:var(--out-b)"></i>Outputs</span>
+  </div>
+</div>
+</body>
+</html>

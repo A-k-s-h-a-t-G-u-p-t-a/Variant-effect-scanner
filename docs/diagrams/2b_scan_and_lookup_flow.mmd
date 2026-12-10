@@ -1,0 +1,40 @@
+flowchart TD
+    S([User opens the application]) --> CH{"Preset protein<br/>or pasted sequence?"}
+    CH -- Preset --> PICK["Choose collection and protein"]
+    CH -- Pasted --> V{"Only the 20 standard letters<br/>and at least 10 residues?"}
+    V -- No --> ERR1["Show which letters are invalid"] --> CH
+    V -- Yes --> KEY["Name the scan by a fingerprint<br/>of the sequence"]
+    PICK --> C{"Saved scan<br/>on disk?"}
+    KEY --> C
+    C -- Yes --> LOADS["Load length × 20 matrix"]
+    C -- No --> BTN["User presses Scan<br/>(about 1.5 seconds per residue)"]
+    BTN --> MODEL["Load model once<br/>(kept in memory)"]
+    MODEL --> TOKN["Tokenize; check every residue<br/>is at its expected token index"]
+    TOKN --> LOOP["Take next 8 positions"]
+    LOOP --> MSK["Replace each with the mask token<br/>in its own copy of the sequence"]
+    MSK --> FWD["One forward pass for all 8 copies"]
+    FWD --> SM["Log-softmax at masked position;<br/>keep the 20 amino acid columns"]
+    SM --> MORE{"Positions left?"}
+    MORE -- Yes --> LOOP
+    MORE -- No --> SAVE["Save matrix to disk"] --> LOADS
+    LOADS --> DER["Compute mutation scores (log-ratio),<br/>entropy and within-protein percentiles"]
+    DER --> TABS["Show tabs: heatmap · lookup ·<br/>most damaging · position importance · validation"]
+    TABS --> Q["User types a mutation, for example E7V"]
+    Q --> P{"Format is letter,<br/>number, letter?"}
+    P -- No --> ERR2["Explain the expected format"] --> Q
+    P -- Yes --> R{"Position inside<br/>the protein?"}
+    R -- No --> ERR3["Show valid range"] --> Q
+    R -- Yes --> W{"Wild-type letter matches<br/>the sequence?"}
+    W -- No --> SUG["Suggest nearby positions with that letter<br/>(numbering may skip the starting Methionine)"] --> Q
+    W -- Yes --> RES["Show score, percentile, uncertainty<br/>and all 20 amino acids at that position"]
+
+    classDef dec fill:#fff4d6,stroke:#c98500,color:#0b0b0b
+    classDef err fill:#fbe0df,stroke:#d03b3b,color:#0b0b0b
+    classDef model fill:#fde8df,stroke:#eb6834,color:#0b0b0b
+    classDef step fill:#e3eefb,stroke:#2a78d6,color:#0b0b0b
+    classDef term fill:#ecebe8,stroke:#52514e,color:#0b0b0b
+    class CH,V,C,MORE,P,R,W dec
+    class ERR1,ERR2,ERR3,SUG err
+    class MODEL,TOKN,LOOP,MSK,FWD,SM model
+    class PICK,KEY,LOADS,BTN,SAVE,DER,TABS,Q,RES step
+    class S term

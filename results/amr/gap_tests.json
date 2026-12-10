@@ -1,0 +1,40 @@
+{
+  "paired_all resistance vs neutral": {
+    "difference": 0.15546192877931353,
+    "lo": 0.066285408444695,
+    "hi": 0.2417086336416413,
+    "p": 0.001,
+    "n_pos": 58,
+    "n_neg": 2263
+  },
+  "paired_resistance keeping activity": {
+    "difference": 0.08855268972253877,
+    "lo": -0.029756436495569426,
+    "hi": 0.1997714956857456,
+    "p": 0.142,
+    "n_pos": 38,
+    "n_neg": 2263
+  },
+  "paired_extended spectrum only": {
+    "difference": 0.09383877280474728,
+    "lo": -0.010964427750773368,
+    "hi": 0.19675972686909501,
+    "p": 0.0775,
+    "n_pos": 42,
+    "n_neg": 2263
+  },
+  "paired_inhibitor resistant only": {
+    "difference": 0.3136624753946893,
+    "lo": 0.15679006146306193,
+    "hi": 0.46993231028803284,
+    "p": 0.00025,
+    "n_pos": 11,
+    "n_neg": 2263
+  },
+  "unpaired_H1_minus_H2": {
+    "difference": 0.3601170586527176,
+    "lo": 0.2755278288890003,
+    "hi": 0.44630634104995154,
+    "p": 0.00025
+  }
+}

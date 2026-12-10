@@ -1,0 +1,37 @@
+flowchart LR
+    EVO["Evolution<br/>natural selection removes<br/>harmful mutations"] --> SEQS["Hundreds of millions of<br/>natural protein sequences"]
+    SEQS --> PRET["Pre-training by masked<br/>language modelling<br/>(done by the model's developers)"]
+    PRET --> KNOW["Implicit knowledge of<br/>evolutionary constraints<br/>inside ESM Cambrian 300M"]
+
+    KNOW --> ASK["Our idea: ask the frozen model<br/>by hiding one position at a time<br/>(zero-shot, laptop, no training)"]
+
+    ASK --> R1["Readout 1<br/>How plausible is the mutant<br/>compared with the original?<br/>→ mutation effect score"]
+    ASK --> R2["Readout 2<br/>How sure is the model about<br/>this position?<br/>→ entropy"]
+    ASK --> R3["Readout 3<br/>What is this protein like, and how<br/>does it tolerate change?<br/>→ embedding · substitution grammar"]
+
+    R1 --> H1{"Hypothesis 1<br/>Scores predict laboratory<br/>fitness measurements"}
+    R2 --> H2{"Hypothesis 2<br/>Confident positions are<br/>functional sites"}
+    R3 --> H3{"Hypothesis 3<br/>The model links relatives that<br/>sequence alignment misses"}
+
+    H1 --> E1["Supported<br/>Spearman 0.455 on 9 experiments<br/>= published 0.454"]
+    H2 --> E2["Supported<br/>area under the curve 0.844;<br/>0.843 within the same amino acid"]
+    H3 --> E3["Not supported in this set<br/>only 1 remote pair, missed;<br/>substitution grammar ranked both<br/>known relative pairs in the top 5%"]
+
+    E1 --> A1["Use: prioritise variants of<br/>uncertain significance"]
+    E2 --> A2["Use: locate likely functional<br/>residues without annotations"]
+    E3 --> A3["Use: explore proteins;<br/>needs a purpose-built test set"]
+
+    classDef bg fill:#ecebe8,stroke:#52514e,color:#0b0b0b
+    classDef idea fill:#fde8df,stroke:#eb6834,color:#0b0b0b
+    classDef read fill:#e3eefb,stroke:#2a78d6,color:#0b0b0b
+    classDef hyp fill:#fff4d6,stroke:#c98500,color:#0b0b0b
+    classDef yes fill:#dcf3ea,stroke:#1baf7a,color:#0b0b0b
+    classDef no fill:#fbe0df,stroke:#d03b3b,color:#0b0b0b
+    classDef use fill:#ffffff,stroke:#8a8984,color:#0b0b0b
+    class EVO,SEQS,PRET,KNOW bg
+    class ASK idea
+    class R1,R2,R3 read
+    class H1,H2,H3 hyp
+    class E1,E2 yes
+    class E3 no
+    class A1,A2,A3 use

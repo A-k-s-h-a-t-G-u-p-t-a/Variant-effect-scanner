@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>System Architecture</title>
+<style>
+  :root {
+    --ink: #0b0b0b; --ink-2: #52514e; --line: #8a8984; --bg: #ffffff;
+    --pres: #e3eefb; --pres-b: #2a78d6;
+    --cache: #efeafc; --cache-b: #4a3aa7;
+    --svc: #dcf3ea; --svc-b: #1baf7a;
+    --mod: #fde8df; --mod-b: #eb6834;
+    --data: #ecebe8; --data-b: #52514e;
+    --batch: #fff4d6; --batch-b: #c98500;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+  #diagram { width: 1560px; padding: 32px; background: var(--bg); }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: var(--ink-2); font-size: 15px; margin: 0 0 22px; }
+  .grid { display: grid; grid-template-columns: 1fr 360px; gap: 28px; align-items: start; }
+  .layer { border: 2px solid; border-radius: 10px; padding: 12px 14px 14px; }
+  .layer h2 { font-size: 16px; margin: 0 0 10px; display: flex; gap: 8px; align-items: baseline; }
+  .layer h2 .num { display: inline-flex; width: 24px; height: 24px; border-radius: 50%; color: #fff;
+                   align-items: center; justify-content: center; font-size: 13px; flex: none; }
+  .layer h2 .note { font-weight: normal; color: var(--ink-2); font-size: 13px; }
+  .row { display: grid; gap: 10px; }
+  .box { background: #fff; border: 1.5px solid; border-radius: 7px; padding: 8px 10px; font-size: 13.5px; line-height: 1.35; }
+  .box b { display: block; font-size: 14px; margin-bottom: 2px; font-family: Consolas, "Courier New", monospace; }
+  .box b.plain { font-family: Arial, Helvetica, sans-serif; }
+  .pres { background: var(--pres); border-color: var(--pres-b); } .pres .num { background: var(--pres-b); } .pres .box { border-color: var(--pres-b); }
+  .cache { background: var(--cache); border-color: var(--cache-b); } .cache .num { background: var(--cache-b); } .cache .box { border-color: var(--cache-b); }
+  .svc { background: var(--svc); border-color: var(--svc-b); } .svc .num { background: var(--svc-b); } .svc .box { border-color: var(--svc-b); }
+  .mod { background: var(--mod); border-color: var(--mod-b); } .mod .num { background: var(--mod-b); } .mod .box { border-color: var(--mod-b); }
+  .data { background: var(--data); border-color: var(--data-b); } .data .num { background: var(--data-b); } .data .box { border-color: var(--data-b); }
+  .batch { background: var(--batch); border-color: var(--batch-b); } .batch .box { border-color: var(--batch-b); }
+  .ext { background: #fff; border-color: var(--line); border-style: dashed; } .ext .box { border-color: var(--line); border-style: dashed; }
+  .arrow { text-align: center; color: var(--line); font-size: 13px; line-height: 1; padding: 5px 0; }
+  .arrow .a { font-size: 20px; display: block; color: #6b6a66; }
+  .user { margin: 0 auto; width: 300px; text-align: center; border: 2px solid var(--ink); border-radius: 999px; padding: 9px; font-weight: bold; font-size: 15px; }
+  .side h2 { font-size: 16px; }
+  .link { font-size: 12.5px; color: var(--ink-2); margin-top: 8px; }
+  .facts { margin-top: 22px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .fact { border-left: 4px solid var(--line); padding: 4px 10px; font-size: 13.5px; color: var(--ink-2); }
+  .fact b { color: var(--ink); display: block; font-size: 15px; }
+</style>
+</head>
+<body>
+<div id="diagram">
+  <h1>System architecture: Variant Effect Scanner</h1>
+  <p class="sub">Five layers serve the interactive application; an offline batch pipeline produces the saved results; external services are contacted only on first run or during a build.</p>
+
+  <div class="grid">
+    <div>
+      <div class="user">User in a web browser</div>
+      <div class="arrow"><span class="a">⇅</span>Streamlit server (http://localhost:8501)</div>
+
+      <div class="layer pres">
+        <h2><span class="num">1</span>Presentation layer <span class="note">Streamlit</span></h2>
+        <div class="row" style="grid-template-columns: 1.5fr 1.2fr 1fr 1fr;">
+          <div class="box"><b>app.py</b>View selector · sidebar (preset or pasted protein) · 5 tabs: heatmap, mutation lookup, most damaging, position importance, validation</div>
+          <div class="box"><b>graph_page.py</b>Similarity graph · protein panel · 3D structure · relationship analysis</div>
+          <div class="box"><b class="plain">Plotly</b>Interactive heatmaps, bar charts, line charts, scatter plots, graph</div>
+          <div class="box"><b class="plain">py3Dmol + 3Dmol.js</b>Rotatable AlphaFold structure coloured by confidence</div>
+        </div>
+      </div>
+      <div class="arrow"><span class="a">↓</span></div>
+
+      <div class="layer cache">
+        <h2><span class="num">2</span>Caching layer <span class="note">nothing is computed twice</span></h2>
+        <div class="row" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="box"><b>st.cache_resource</b>Model and tokenizer, loaded once per server</div>
+          <div class="box"><b>st.cache_data</b>Scan analyses, benchmark tables, graph data</div>
+          <div class="box"><b class="plain">Disk cache</b><code>results/logprobs/{key}.npy</code>: one saved scan per sequence; presets open instantly</div>
+        </div>
+      </div>
+      <div class="arrow"><span class="a">↓</span></div>
+
+      <div class="layer svc">
+        <h2><span class="num">3</span>Service layer <span class="note">src/ · shared by the application and the batch pipeline</span></h2>
+        <div class="row" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="box"><b>score.py</b>Token offset check · masking · batched scan (8 positions per pass) · log-ratio · entropy</div>
+          <div class="box"><b>evaluate.py</b>Scan cache · single and multi-mutant scoring · Spearman</div>
+          <div class="box"><b>presets.py</b>The 35 pre-scanned proteins</div>
+          <div class="box"><b>embed.py</b>Mean-pooled protein embeddings</div>
+          <div class="box"><b>graph.py</b>Substitution grammar · neighbours · layout · alignment z-score</div>
+          <div class="box"><b>structures.py</b>AlphaFold download · backbone thumbnails</div>
+          <div class="box"><b>plot.py</b>Static heatmaps for the report</div>
+          <div class="box"><b>model.py</b>Model and tokenizer loader</div>
+        </div>
+      </div>
+      <div class="arrow"><span class="a">↓</span></div>
+
+      <div class="row" style="grid-template-columns: 1fr 1fr; gap: 16px;">
+        <div class="layer mod">
+          <h2><span class="num">4</span>Model layer</h2>
+          <div class="row">
+            <div class="box"><b class="plain">ESM Cambrian 300M</b>Frozen protein language model · 30 layers · 960 values per residue</div>
+            <div class="box"><b class="plain">Hugging Face Transformers + PyTorch</b>Processor only · 32-bit floating point · 4 threads · no graphics card</div>
+          </div>
+        </div>
+        <div class="layer data">
+          <h2><span class="num">5</span>Data layer <span class="note">plain files</span></h2>
+          <div class="row">
+            <div class="box"><b>data/</b>Sequences · 9 ProteinGym experiments · UniProt annotations and metadata · 35 AlphaFold structures</div>
+            <div class="box"><b>results/</b>Saved scans · benchmark and site tables · embeddings · graph.json · figures</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="layer batch">
+        <h2>Offline batch pipeline <span class="note" style="font-weight:normal;color:#52514e;font-size:13px">scripts/</span></h2>
+        <div class="row">
+          <div class="box"><b>verify.py</b>Gate 1: token offset</div>
+          <div class="box"><b>scan.py</b>Gates 2–3: haemoglobin checks and heatmaps</div>
+          <div class="box"><b>proteingym.py</b>Gate 4: benchmark against laboratory data</div>
+          <div class="box"><b>entropy_sites.py · entropy_control.py</b>Functional sites and amino acid control</div>
+          <div class="box"><b>build_graph.py</b>Embeddings · structures · alignment · graph</div>
+        </div>
+        <div class="link">Uses the service layer (3); writes to the data layer (5).</div>
+      </div>
+      <div style="height: 22px"></div>
+      <div class="layer ext">
+        <h2>External services</h2>
+        <div class="row">
+          <div class="box"><b class="plain">Hugging Face Hub</b>Model weights, first run only</div>
+          <div class="box"><b class="plain">UniProt REST</b>Sequences · functional sites · families</div>
+          <div class="box"><b class="plain">AlphaFold API</b>Predicted structures</div>
+          <div class="box"><b class="plain">ProteinGym</b>Laboratory measurements</div>
+          <div class="box"><b class="plain">jsDelivr</b>3Dmol.js viewer script</div>
+        </div>
+        <div class="link">Contacted by the model layer (weights), the batch pipeline (data) and the browser (viewer).</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><b>No training, no graphics card</b>Runs on a 16 GB laptop</div>
+    <div class="fact"><b>About 1.5 seconds per residue</b>Live scan of a pasted sequence</div>
+    <div class="fact"><b>35 proteins pre-scanned</b>Open instantly from the disk cache</div>
+    <div class="fact"><b>One code path</b>Application and batch scripts share src/</div>
+  </div>
+</div>
+</body>
+</html>

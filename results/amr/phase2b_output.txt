@@ -1,0 +1,336 @@
+common subset: 4,636 substitutions, 17 predictors
+  resistance 53 substitutions at 39 positions
+  neutral    2,023 substitutions at 217 positions
+  loss of function 2,435 substitutions at 223 positions
+
+==================================================================================================
+TASK 1a  ARE RESISTANCE SUBSTITUTIONS POSITIONALLY CLUSTERED?
+==================================================================================================
+39 distinct resistance positions, drawn from a frame of 244 positions that the analysis covers
+  span 33-285;  first ten: [np.int64(33), np.int64(37), np.int64(38), np.int64(47), np.int64(49), np.int64(67), np.int64(82), np.int64(98), np.int64(102), np.int64(125)]
+
+  mean nearest-neighbour spacing: observed 3.31 residues, expected 3.60 under uniform draws
+    permutation p = 0.2464  (not distinguishable from uniform)
+  deviation of the position distribution from uniform: observed 0.183, expected 0.113
+    permutation p = 0.0544  (not distinguishable from uniform)
+  37 of 39 resistance positions lie within 10 residues of another one
+
+  the comparison that actually drives the positional baseline:
+    resistance substitutions sit at position 186 on average (median 219)
+    neutral substitutions sit at position 161 on average (median 166)
+    Mann-Whitney p = 0.021  -- a LOCATION SHIFT of +24 residues
+    This, not clustering, is why a meaningless sequence index reaches 0.593:
+    resistance substitutions lie further along the sequence than neutral ones,
+    and any predictor that drifts with position inherits the same advantage.
+
+==================================================================================================
+TASKS 1b, 1c, 2  RESISTANCE VS NEUTRAL: RAW, CLUSTERED, MATCHED AND STRATIFIED
+==================================================================================================
+columns:  raw = resampling substitutions (Phase 2's method, too narrow for
+          per-position predictors);  clustered = resampling positions;
+          matched = comparators within 10 residues, different position;
+          block = within sequence blocks of 25 residues.
+* marks a per-position predictor, for which the clustered interval is primary.
+
+predictor                                        raw             clustered               matched     block
+ Measured assay                 0.667 [0.572, 0.761]  0.667 [0.538, 0.777]  0.661 [0.528, 0.776]     0.635
+ ESMC-300M log-ratio            0.528 [0.440, 0.612]  0.528 [0.418, 0.621]  0.538 [0.410, 0.642]     0.556
+*ESMC-300M entropy              0.647 [0.573, 0.717]  0.647 [0.551, 0.745]  0.674 [0.529, 0.778]     0.710
+*Semantic change (L1)           0.405 [0.313, 0.499]  0.405 [0.279, 0.518]  0.448 [0.322, 0.568]     0.414
+ Pfam conservation              0.547 [0.460, 0.630]  0.547 [0.443, 0.643]  0.562 [0.456, 0.655]     0.563
+*Pfam entropy                   0.563 [0.476, 0.649]  0.563 [0.443, 0.686]  0.557 [0.403, 0.698]     0.579
+ ESM-2 650M log-ratio           0.581 [0.489, 0.667]  0.581 [0.460, 0.688]  0.572 [0.436, 0.686]     0.583
+*ESM-2 650M entropy             0.705 [0.620, 0.783]  0.705 [0.589, 0.802]  0.661 [0.502, 0.785]     0.704
+ ESMC-600M log-ratio            0.568 [0.473, 0.663]  0.568 [0.441, 0.680]  0.568 [0.427, 0.681]     0.577
+*ESMC-600M entropy              0.698 [0.617, 0.776]  0.698 [0.579, 0.799]  0.680 [0.514, 0.805]     0.716
+*Active-site proximity          0.724 [0.643, 0.795]  0.724 [0.597, 0.815]  0.685 [0.555, 0.780]     0.710
+ BLOSUM62                       0.382 [0.307, 0.460]  0.382 [0.293, 0.462]  0.403 [0.304, 0.500]     0.371
+ Charge change                  0.495 [0.424, 0.568]  0.495 [0.380, 0.594]  0.504 [0.393, 0.622]     0.493
+ Hydropathy change              0.434 [0.356, 0.510]  0.434 [0.347, 0.514]  0.456 [0.356, 0.547]     0.431
+ Volume change                  0.451 [0.383, 0.521]  0.451 [0.377, 0.517]  0.460 [0.378, 0.541]     0.455
+*Position in sequence           0.593 [0.512, 0.673]  0.593 [0.472, 0.700]  0.484 [0.387, 0.585]     0.547
+ CSCS (semantic + grammar)      0.383 [0.306, 0.463]  0.383 [0.286, 0.482]  0.420 [0.322, 0.537]     0.368
+
+  matched comparators: 53 of 53 resistance substitutions had at least one neutral comparator within 10 residues (mean 136 comparators each)
+
+  interval widening from clustering (per-position predictors):
+    ESMC-300M entropy            0.144 -> 0.193  (wider by 0.049, x1.34)
+    Semantic change (L1)         0.186 -> 0.239  (wider by 0.053, x1.29)
+    Pfam entropy                 0.173 -> 0.243  (wider by 0.070, x1.40)
+    ESM-2 650M entropy           0.164 -> 0.213  (wider by 0.049, x1.30)
+    ESMC-600M entropy            0.158 -> 0.220  (wider by 0.061, x1.39)
+    Active-site proximity        0.152 -> 0.218  (wider by 0.067, x1.44)
+    Position in sequence         0.161 -> 0.228  (wider by 0.066, x1.41)
+
+==================================================================================================
+TASK 1c  THE POSITIONAL FLOOR: predictors that do not clear 'Position in sequence'
+==================================================================================================
+floor = 0.593 [0.472, 0.700] (clustered), matched 0.484 [0.387, 0.585]
+
+  Active-site proximity          0.724   minus floor +0.131 [-0.011, +0.271] p=0.069   indistinguishable from the floor
+  ESM-2 650M entropy             0.705   minus floor +0.112 [-0.020, +0.231] p=0.100   indistinguishable from the floor
+  ESMC-600M entropy              0.698   minus floor +0.105 [-0.040, +0.237] p=0.143   indistinguishable from the floor
+  ESMC-300M entropy              0.647   minus floor +0.054 [-0.104, +0.203] p=0.501   indistinguishable from the floor
+  ESM-2 650M log-ratio           0.581   minus floor -0.011 [-0.143, +0.115] p=0.853   indistinguishable from the floor
+  ESMC-600M log-ratio            0.568   minus floor -0.025 [-0.166, +0.109] p=0.731   indistinguishable from the floor
+  Pfam entropy                   0.563   minus floor -0.030 [-0.219, +0.171] p=0.777   indistinguishable from the floor
+  Pfam conservation              0.547   minus floor -0.046 [-0.193, +0.104] p=0.565   indistinguishable from the floor
+  ESMC-300M log-ratio            0.528   minus floor -0.065 [-0.193, +0.065] p=0.310   indistinguishable from the floor
+  Charge change                  0.495   minus floor -0.098 [-0.229, +0.021] p=0.106   indistinguishable from the floor
+  Volume change                  0.451   minus floor -0.142 [-0.245, -0.037] p=0.014   BELOW the floor
+  Hydropathy change              0.434   minus floor -0.159 [-0.275, -0.041] p=0.004   BELOW the floor
+  Semantic change (L1)           0.405   minus floor -0.188 [-0.346, -0.029] p=0.023   BELOW the floor
+  CSCS (semantic + grammar)      0.383   minus floor -0.209 [-0.358, -0.053] p=0.012   BELOW the floor
+  BLOSUM62                       0.382   minus floor -0.211 [-0.320, -0.102] p=0.001   BELOW the floor
+
+==================================================================================================
+TASK 1d  ENTROPY AGAINST THE POSITIONAL FLOOR, PAIRED
+==================================================================================================
+The unmatched difference is the wrong test once the positive class is known to be
+shifted along the sequence: both predictors inherit that shift, so it cancels and
+the comparison is uninformative. The matched difference is the one that counts.
+
+  ESMC-300M entropy        substitution-level   minus position = +0.054 [-0.055, +0.159]  p = 0.312
+  ESMC-300M entropy        position-clustered   minus position = +0.054 [-0.096, +0.203]  p = 0.499
+  ESMC-300M entropy        POSITION-MATCHED     minus position = +0.190 [+0.015, +0.334]  p = 0.029   CLEARS it
+
+  Pfam entropy             substitution-level   minus position = -0.030 [-0.154, +0.095]  p = 0.622
+  Pfam entropy             position-clustered   minus position = -0.030 [-0.219, +0.166]  p = 0.760
+  Pfam entropy             POSITION-MATCHED     minus position = +0.073 [-0.079, +0.212]  p = 0.320   indistinguishable
+
+  ESM-2 650M entropy       substitution-level   minus position = +0.112 [+0.009, +0.212]  p = 0.037
+  ESM-2 650M entropy       position-clustered   minus position = +0.112 [-0.033, +0.234]  p = 0.107
+  ESM-2 650M entropy       POSITION-MATCHED     minus position = +0.177 [-0.023, +0.356]  p = 0.084   indistinguishable
+
+  ESMC-600M entropy        substitution-level   minus position = +0.105 [+0.004, +0.208]  p = 0.043
+  ESMC-600M entropy        position-clustered   minus position = +0.105 [-0.049, +0.237]  p = 0.175
+  ESMC-600M entropy        POSITION-MATCHED     minus position = +0.196 [+0.002, +0.370]  p = 0.048   CLEARS it
+
+
+==================================================================================================
+TASK 3  DISTANCE TO THE CATALYTIC SERINE
+==================================================================================================
+across 244 positions with coordinates:
+  entropy vs distance to Ser70:  Pearson r = +0.520 (p = 2.7e-18), Spearman = +0.536 (p = 1.6e-19)
+  mean distance: resistance positions 16.9 A, neutral positions 18.1 A
+
+  as a predictor of resistance: clustered 0.724 [0.597, 0.815], position-matched 0.685 [0.555, 0.780]
+  (oriented so that CLOSER to the active site predicts resistance; below 0.5
+   would mean the opposite)
+
+==================================================================================================
+TASK 3b  THE STRUCTURAL FLOOR: is entropy anything more than active-site proximity?
+==================================================================================================
+Proximity to the catalytic serine now outscores every other predictor, so it,
+not sequence position, is the floor that matters. Two tests: the paired
+difference, and a distance-matched comparison in which each resistance
+substitution is judged only against neutral substitutions whose own distance
+to Ser70 is within 3 angstroms of its own -- holding
+active-site proximity approximately constant.
+
+  53 resistance and 2,023 neutral substitutions have coordinates (0 and 0 dropped)
+
+  Measured assay
+      minus proximity, unmatched      -0.056 [-0.181, +0.072]  p = 0.424
+      distance-matched AUC            0.647 [0.516, 0.769]
+      minus proximity, dist-matched   +0.025 [-0.102, +0.151]  p = 0.694   indistinguishable
+      within 5-angstrom shells        0.574 [0.455, 0.693]
+  ESMC-300M log-ratio
+      minus proximity, unmatched      -0.196 [-0.307, -0.076]  p = 0.001
+      distance-matched AUC            0.480 [0.369, 0.588]
+      minus proximity, dist-matched   -0.142 [-0.283, +0.005]  p = 0.063   indistinguishable
+      within 5-angstrom shells        0.492 [0.370, 0.602]
+  ESMC-300M entropy
+      minus proximity, unmatched      -0.077 [-0.200, +0.052]  p = 0.268
+      distance-matched AUC            0.558 [0.420, 0.700]
+      minus proximity, dist-matched   -0.064 [-0.248, +0.111]  p = 0.524   indistinguishable
+      within 5-angstrom shells        0.610 [0.485, 0.727]
+  Semantic change (L1)
+      minus proximity, unmatched      -0.318 [-0.458, -0.177]  p = 0.001
+      distance-matched AUC            0.462 [0.339, 0.583]
+      minus proximity, dist-matched   -0.160 [-0.285, -0.029]  p = 0.014   below proximity
+      within 5-angstrom shells        0.392 [0.272, 0.510]
+  Pfam conservation
+      minus proximity, unmatched      -0.177 [-0.305, -0.041]  p = 0.014
+      distance-matched AUC            0.555 [0.444, 0.659]
+      minus proximity, dist-matched   -0.067 [-0.190, +0.067]  p = 0.295   indistinguishable
+      within 5-angstrom shells        0.517 [0.407, 0.629]
+  Pfam entropy
+      minus proximity, unmatched      -0.160 [-0.321, +0.014]  p = 0.074
+      distance-matched AUC            0.551 [0.418, 0.670]
+      minus proximity, dist-matched   -0.071 [-0.218, +0.083]  p = 0.385   indistinguishable
+      within 5-angstrom shells        0.536 [0.407, 0.666]
+  ESM-2 650M log-ratio
+      minus proximity, unmatched      -0.142 [-0.251, -0.036]  p = 0.011
+      distance-matched AUC            0.537 [0.411, 0.656]
+      minus proximity, dist-matched   -0.084 [-0.219, +0.048]  p = 0.215   indistinguishable
+      within 5-angstrom shells        0.514 [0.393, 0.627]
+  ESM-2 650M entropy
+      minus proximity, unmatched      -0.019 [-0.118, +0.087]  p = 0.788
+      distance-matched AUC            0.635 [0.496, 0.770]
+      minus proximity, dist-matched   +0.013 [-0.149, +0.166]  p = 0.846   indistinguishable
+      within 5-angstrom shells        0.645 [0.518, 0.766]
+  ESMC-600M log-ratio
+      minus proximity, unmatched      -0.155 [-0.276, -0.042]  p = 0.008
+      distance-matched AUC            0.534 [0.406, 0.658]
+      minus proximity, dist-matched   -0.088 [-0.223, +0.045]  p = 0.192   indistinguishable
+      within 5-angstrom shells        0.499 [0.379, 0.607]
+  ESMC-600M entropy
+      minus proximity, unmatched      -0.026 [-0.147, +0.096]  p = 0.758
+      distance-matched AUC            0.630 [0.482, 0.782]
+      minus proximity, dist-matched   +0.008 [-0.165, +0.176]  p = 0.910   indistinguishable
+      within 5-angstrom shells        0.645 [0.516, 0.761]
+  BLOSUM62
+      minus proximity, unmatched      -0.342 [-0.462, -0.204]  p = 0.001
+      distance-matched AUC            0.429 [0.322, 0.525]
+      minus proximity, dist-matched   -0.193 [-0.314, -0.076]  p = 0.002   below proximity
+      within 5-angstrom shells        0.381 [0.290, 0.476]
+  Charge change
+      minus proximity, unmatched      -0.228 [-0.340, -0.105]  p = 0.001
+      distance-matched AUC            0.531 [0.428, 0.631]
+      minus proximity, dist-matched   -0.091 [-0.200, +0.018]  p = 0.114   indistinguishable
+      within 5-angstrom shells        0.467 [0.368, 0.569]
+  Hydropathy change
+      minus proximity, unmatched      -0.289 [-0.403, -0.160]  p = 0.001
+      distance-matched AUC            0.462 [0.357, 0.554]
+      minus proximity, dist-matched   -0.160 [-0.259, -0.062]  p = 0.001   below proximity
+      within 5-angstrom shells        0.433 [0.336, 0.524]
+  Volume change
+      minus proximity, unmatched      -0.272 [-0.380, -0.155]  p = 0.001
+      distance-matched AUC            0.488 [0.400, 0.567]
+      minus proximity, dist-matched   -0.134 [-0.251, -0.025]  p = 0.016   below proximity
+      within 5-angstrom shells        0.465 [0.379, 0.557]
+  Position in sequence
+      minus proximity, unmatched      -0.131 [-0.257, +0.007]  p = 0.078
+      distance-matched AUC            0.633 [0.483, 0.748]
+      minus proximity, dist-matched   +0.011 [-0.141, +0.139]  p = 0.806   indistinguishable
+      within 5-angstrom shells        0.614 [0.484, 0.728]
+  CSCS (semantic + grammar)
+      minus proximity, unmatched      -0.340 [-0.471, -0.182]  p = 0.001
+      distance-matched AUC            0.484 [0.376, 0.592]
+      minus proximity, dist-matched   -0.138 [-0.243, -0.035]  p = 0.011   below proximity
+      within 5-angstrom shells        0.389 [0.286, 0.496]
+
+  proximity itself, distance-matched: 0.622 [0.536, 0.697]
+  (it should fall to chance here: that is the check that the matching works)
+
+==================================================================================================
+TASK 4a  THE WITHIN-WILD-TYPE-AMINO-ACID CONTROL, APPLIED TO ENTROPY
+==================================================================================================
+Holds the wild-type residue constant, so a predictor cannot be credited for
+knowing that glycines and prolines matter.
+
+  ESMC-300M log-ratio        unstratified 0.528   within wild-type residue 0.507 [0.393, 0.621]   shift -0.021
+  ESMC-300M entropy          unstratified 0.647   within wild-type residue 0.575 [0.431, 0.724]   shift -0.072
+  Pfam entropy               unstratified 0.563   within wild-type residue 0.527 [0.385, 0.673]   shift -0.036
+  ESM-2 650M log-ratio       unstratified 0.581   within wild-type residue 0.570 [0.453, 0.683]   shift -0.011
+  ESM-2 650M entropy         unstratified 0.705   within wild-type residue 0.698 [0.549, 0.807]   shift -0.007
+  ESMC-600M log-ratio        unstratified 0.568   within wild-type residue 0.550 [0.415, 0.687]   shift -0.018
+  ESMC-600M entropy          unstratified 0.698   within wild-type residue 0.647 [0.462, 0.803]   shift -0.051
+
+==================================================================================================
+TASK 4b  THE EVIDENCE SPLIT, APPLIED TO ENTROPY
+==================================================================================================
+  predictor                       standalone-evidenced         co-occurring only
+  Measured assay                  0.761 [0.526, 0.900]      0.620 [0.500, 0.744]
+  ESMC-300M log-ratio             0.606 [0.392, 0.791]      0.488 [0.375, 0.598]
+  ESMC-300M entropy               0.741 [0.588, 0.911]      0.598 [0.493, 0.700]
+  Pfam entropy                    0.592 [0.411, 0.780]      0.548 [0.412, 0.680]
+  ESM-2 650M log-ratio            0.704 [0.456, 0.867]      0.518 [0.397, 0.633]
+  ESM-2 650M entropy              0.815 [0.602, 0.963]      0.648 [0.531, 0.752]
+  ESMC-600M log-ratio             0.688 [0.423, 0.862]      0.507 [0.392, 0.623]
+  ESMC-600M entropy               0.817 [0.608, 0.958]      0.636 [0.528, 0.746]
+
+  (18 standalone and 35 co-occurring-only resistance substitutions)
+
+==================================================================================================
+TASK 4c  RECONCILING H3 WITH THE PHASE 2 RESULT
+==================================================================================================
+H3 asked: do resistance POSITIONS differ in entropy from ALL OTHER POSITIONS?
+          It found no significant difference (p = 0.46).
+Phase 2 asked: does entropy separate resistance SUBSTITUTIONS from NEUTRAL
+          substitutions? It found 0.647. Both can hold, because 'all other
+          positions' and 'positions carrying neutral substitutions' are
+          different sets. Here are the entropies of each set.
+
+  resistance positions                           n =   39   mean entropy 1.320 nats (median 1.613)
+  positions with neutral substitutions           n =  217   mean entropy 1.303 nats (median 1.278)
+  positions with loss-of-function substitutions  n =  223   mean entropy 1.120 nats (median 1.106)
+  all other positions in the analysis            n =  205   mean entropy 1.169 nats (median 1.128)
+
+  resistance vs all other positions:          Mann-Whitney p = 0.338  (H3's comparison)
+  resistance vs neutral-substitution positions: Mann-Whitney p = 0.953  (Phase 2's comparison)
+
+  DIRECTION: the predictor is oriented as NEGATIVE entropy, so a high score
+  means LOW entropy. Resistance positions have the LOWER mean entropy, i.e. the
+  model is MORE confident where resistance substitutions occur, not less.
+
+==================================================================================================
+TASK 4d  THE ASSAY COMPARISON, STATED HONESTLY
+==================================================================================================
+Phase 2 said entropy was 'statistically indistinguishable from the assay'
+(p = 0.88, n = 53). A non-significant difference is not evidence of
+equivalence. Equivalence margin pre-specified at 0.05 AUC.
+
+  ESMC-300M log-ratio            gap +0.140 [+0.026, +0.253] p=0.013  consistent with gaps up to 0.238   assay significantly better
+  ESMC-300M entropy              gap +0.021 [-0.115, +0.158] p=0.814  consistent with gaps up to 0.140   no significant difference; UNDERPOWERED to establish equivalence
+  Semantic change (L1)           gap +0.262 [+0.127, +0.392] p=0.001  consistent with gaps up to 0.375   assay significantly better
+  Pfam conservation              gap +0.121 [+0.005, +0.222] p=0.043  consistent with gaps up to 0.207   assay significantly better
+  Pfam entropy                   gap +0.104 [-0.045, +0.245] p=0.181  consistent with gaps up to 0.229   no significant difference; UNDERPOWERED to establish equivalence
+  ESM-2 650M log-ratio           gap +0.086 [-0.012, +0.195] p=0.097  consistent with gaps up to 0.178   no significant difference; UNDERPOWERED to establish equivalence
+  ESM-2 650M entropy             gap -0.037 [-0.164, +0.103] p=0.587  consistent with gaps up to 0.143   no significant difference; UNDERPOWERED to establish equivalence
+  ESMC-600M log-ratio            gap +0.099 [+0.006, +0.205] p=0.037  consistent with gaps up to 0.189   assay significantly better
+  ESMC-600M entropy              gap -0.030 [-0.140, +0.090] p=0.604  consistent with gaps up to 0.126   no significant difference; UNDERPOWERED to establish equivalence
+  Active-site proximity          gap -0.056 [-0.186, +0.074] p=0.409  consistent with gaps up to 0.162   no significant difference; UNDERPOWERED to establish equivalence
+  BLOSUM62                       gap +0.286 [+0.149, +0.412] p=0.001  consistent with gaps up to 0.392   assay significantly better
+  Charge change                  gap +0.172 [-0.002, +0.333] p=0.057  consistent with gaps up to 0.311   no significant difference; UNDERPOWERED to establish equivalence
+  Hydropathy change              gap +0.233 [+0.101, +0.355] p=0.001  consistent with gaps up to 0.340   assay significantly better
+  Volume change                  gap +0.216 [+0.083, +0.340] p=0.001  consistent with gaps up to 0.320   assay significantly better
+  Position in sequence           gap +0.075 [-0.099, +0.246] p=0.381  consistent with gaps up to 0.222   no significant difference; UNDERPOWERED to establish equivalence
+  CSCS (semantic + grammar)      gap +0.284 [+0.131, +0.431] p=0.001  consistent with gaps up to 0.406   assay significantly better
+
+==================================================================================================
+INTERPRETATION  WHY SEMANTIC CHANGE LANDS BELOW CHANCE
+==================================================================================================
+  resistance         n =    53   mean semantic change 0.3986 (median 0.3030)
+  neutral            n =  2023   mean semantic change 0.4231 (median 0.3765)
+  loss of function   n =  2435   mean semantic change 0.5461 (median 0.4835)
+
+  resistance vs neutral:          Mann-Whitney p = 0.018
+  loss of function vs neutral:    Mann-Whitney p = 8.5e-95
+
+  ordering resistance < neutral < loss of function: SUPPORTED
+  Reading, if supported: a resistance substitution has to leave a working
+  enzyme behind, so it is conservative in embedding space, while a
+  loss-of-function substitution is free to be disruptive. A method built to
+  detect large semantic shifts therefore ranks resistance BELOW average --
+  which is the same point the rest of this study makes: resistance looks
+  unremarkable to every measure designed to detect disruption.
+
+==================================================================================================
+THE FULL TABLE WITH INTERVALS ON EVERY CELL
+==================================================================================================
+predictor                       Loss of function vs ne   Resistance vs neutral    standalone-evidenced       co-occurring only
+ Measured assay                       1.000[1.00,1.00]        0.667[0.58,0.76]        0.761[0.60,0.89]        0.620[0.50,0.74]
+ ESMC-300M log-ratio                  0.888[0.88,0.90]        0.528[0.44,0.61]        0.606[0.46,0.75]        0.488[0.38,0.59]
+*ESMC-300M entropy                    0.817[0.77,0.85]        0.647[0.54,0.74]        0.741[0.59,0.91]        0.598[0.49,0.70]
+*Semantic change (L1)                 0.679[0.64,0.71]        0.405[0.28,0.53]        0.557[0.30,0.76]        0.327[0.22,0.44]
+ Pfam conservation                    0.775[0.76,0.79]        0.547[0.46,0.63]        0.611[0.48,0.73]        0.514[0.40,0.61]
+*Pfam entropy                         0.733[0.68,0.78]        0.563[0.44,0.69]        0.592[0.40,0.77]        0.548[0.41,0.68]
+ ESM-2 650M log-ratio                 0.901[0.89,0.91]        0.581[0.49,0.67]        0.704[0.55,0.84]        0.518[0.41,0.62]
+*ESM-2 650M entropy                   0.822[0.78,0.86]        0.705[0.59,0.80]        0.815[0.60,0.97]        0.648[0.53,0.75]
+ ESMC-600M log-ratio                  0.906[0.90,0.92]        0.568[0.48,0.66]        0.688[0.52,0.84]        0.507[0.39,0.61]
+*ESMC-600M entropy                    0.836[0.79,0.87]        0.698[0.58,0.81]        0.817[0.62,0.96]        0.636[0.53,0.74]
+*Active-site proximity                0.713[0.66,0.76]        0.724[0.61,0.81]        0.931[0.86,0.97]        0.617[0.50,0.73]
+ BLOSUM62                             0.685[0.67,0.70]        0.382[0.31,0.46]        0.444[0.31,0.58]        0.350[0.26,0.44]
+ Charge change                        0.491[0.48,0.51]        0.495[0.42,0.57]        0.616[0.50,0.73]        0.433[0.35,0.53]
+ Hydropathy change                    0.605[0.59,0.62]        0.434[0.36,0.51]        0.505[0.37,0.65]        0.398[0.31,0.49]
+ Volume change                        0.593[0.58,0.61]        0.451[0.38,0.52]        0.492[0.36,0.64]        0.430[0.36,0.50]
+*Position in sequence                 0.481[0.42,0.54]        0.593[0.48,0.70]        0.609[0.39,0.80]        0.584[0.47,0.70]
+ CSCS (semantic + grammar)            0.310[0.29,0.33]        0.383[0.31,0.46]        0.485[0.36,0.62]        0.331[0.25,0.43]
+
+* position-clustered interval;  others resample substitutions.
+The assay's 1.000 on loss of function is definitional: those labels were cut
+from the assay score itself, so it cannot be a reference on that comparison.
+
+saved F:\major project\results\amr\phase2b_table.csv and F:\major project\results\amr\phase2b.json

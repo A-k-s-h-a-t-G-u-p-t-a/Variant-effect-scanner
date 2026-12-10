@@ -1,0 +1,59 @@
+{
+  "family": "SHV",
+  "reference": "SHV-1",
+  "reference_accession": "AAV38100",
+  "reference_length": 286,
+  "mapped_residues": 265,
+  "mature_range_seq": [
+    22,
+    286
+  ],
+  "n_entries": 256,
+  "skipped": {
+    "no sequence": 43,
+    "length differs": 10,
+    "identical to reference": 1
+  },
+  "n_distinct_substitutions": 150,
+  "n_resistance_substitutions": 34,
+  "n_resistance_positions": 29,
+  "substitutions_per_resistance_position": 1.1724137931034482,
+  "resistance_positions": [
+    31,
+    34,
+    39,
+    43,
+    56,
+    60,
+    71,
+    76,
+    85,
+    119,
+    126,
+    144,
+    150,
+    152,
+    165,
+    175,
+    191,
+    201,
+    230,
+    233,
+    234,
+    235,
+    243,
+    267,
+    269,
+    270,
+    276,
+    280,
+    286
+  ],
+  "phenotype_counts": {
+    "2b": 135,
+    "": 54,
+    "2be": 45,
+    "2br": 19,
+    "2ber": 3
+  }
+}

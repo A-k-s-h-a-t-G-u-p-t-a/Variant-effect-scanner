@@ -11,6 +11,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from scipy.stats import spearmanr
 
+import amr_page
 import graph_page
 from src.evaluate import PG_DIR, RESULTS, cached_logprobs, predict_additive
 from src.presets import BENCHMARK_NAMES, GROUPS, list_proteins
@@ -99,14 +100,18 @@ st.sidebar.title("Variant Effect Scanner")
 st.sidebar.caption("Zero-shot mutation effect prediction with the ESM Cambrian 300M protein language model.")
 
 MODES = {"Single protein": "Mutation scanner: one protein",
-         "Protein similarity graph": "Protein similarity graph: all 35 proteins, with 3D structures"}
+         "Protein similarity graph": "Protein similarity graph: all 35 proteins, with 3D structures",
+         "Resistance case study": "Case study: where the scanner fails"}
 st.session_state.setdefault("mode", "Single protein")
 mode = st.segmented_control("Choose a view", list(MODES), format_func=MODES.get, key="mode",
                             required=True, width="stretch")
-if mode == "Protein similarity graph":
+if mode != "Single protein":
     st.sidebar.divider()
     st.sidebar.warning("Research tool only. Scores are model predictions, not a clinical diagnosis.")
-    graph_page.render(open_protein)
+    if mode == "Protein similarity graph":
+        graph_page.render(open_protein)
+    else:
+        amr_page.render()
     st.stop()
 
 source = st.sidebar.radio("Protein source", ["Preset protein", "Paste a sequence"], key="source")

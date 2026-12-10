@@ -1,0 +1,15 @@
+{
+  "trough": -0.953163628167542,
+  "lof_mode": -2.7531039063900975,
+  "neutral_mode": -0.06139367255613948,
+  "margin": 0.15,
+  "bandwidth": 0.15,
+  "lof_max": -1.1031636281675419,
+  "neutral_min": -0.8031636281675419,
+  "note": "Loss-of-function and neutral are separated at the trough of the kernel density of the Stiffler single-mutant fitness distribution, taken between the two principal modes (Gaussian KDE, bandwidth 0.15). Variants within +/-0.15 of the trough are labelled ambiguous and excluded from the loss-of-function analysis. The trough location is stable to within 0.1 across bandwidths 0.08-0.20. ProteinGym's own cutoff for this assay is the median, which falls on the slope rather than in the trough.",
+  "counts": {
+    "lof": 2536,
+    "neutral": 2301,
+    "ambiguous": 159
+  }
+}
